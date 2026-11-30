@@ -1,7 +1,21 @@
 {
-  "builtAt": "2026-11-29T20:40:41.255Z",
+  "builtAt": "2026-11-30T08:40:00.217Z",
   "count": 10,
   "items": [
+    {
+      "title": "Anthropic: High-Value AI Demands Organisational Change",
+      "link": "https://www.artificiallawyer.com/2026/11/30/anthropic-high-value-ai-demands-organisational-change/",
+      "desc": "A new study by Anthropic – which included several law firms and inhouse teams – found that ‘high value deployments’ of AI demand organisational change;",
+      "date": "Mon, 30 Nov 2026 08:04:06 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-08.16.02.png",
+      "source": "Artificial Lawyer",
+      "ts": 1796025846000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "Charting Change in Legal: Why people matter more than ever in the age of AI",
       "link": "https://legaltechnology.com/charting-change-in-legal-why-people-matter-more-than-ever-in-the-age-of-ai/",
@@ -54,7 +68,7 @@
       "ts": 1795643040000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "3 days ago",
+      "when": "4 days ago",
       "strong": true,
       "promo": false
     },
@@ -68,7 +82,7 @@
       "ts": 1795640400000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "3 days ago",
+      "when": "4 days ago",
       "strong": true,
       "promo": false
     },
@@ -110,7 +124,7 @@
       "ts": 1795593282000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "4 days ago",
+      "when": "5 days ago",
       "strong": true,
       "promo": false
     },
@@ -122,20 +136,6 @@
       "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/11/Screenshot-2026-11-24-at-09.43.41.png",
       "source": "Artificial Lawyer",
       "ts": 1795515675000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "5 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "A More Measured Approach to AI Fluency",
-      "link": "https://www.artificiallawyer.com/2026/11/24/a-more-measured-approach-to-ai-fluency/",
-      "desc": "By Peter Duffy, CEO, TITANS. For years, legal tech adoption was measured in licences and logins. GenAI added prompts and tokens. This data shows who",
-      "date": "Tue, 24 Nov 2026 07:42:08 +0000",
-      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/11/Screenshot-2026-11-24-at-07.30.36.png",
-      "source": "Artificial Lawyer",
-      "ts": 1795506128000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
       "when": "5 days ago",
