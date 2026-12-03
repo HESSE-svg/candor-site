@@ -1,7 +1,35 @@
 {
-  "builtAt": "2026-12-02T02:59:31.139Z",
+  "builtAt": "2026-12-03T07:46:51.483Z",
   "count": 10,
   "items": [
+    {
+      "title": "AI For Modern Compliance: A Practical Framework For Leaders",
+      "link": "https://abovethelaw.com/2026/11/ai-for-modern-compliance-a-practical-framework-for-leaders/",
+      "desc": "[Sponsored] How AI works in practice, and its quantifiable impact on compliance operations. The post AI For Modern Compliance: A Practical Framework For Leaders appeared first on Above the Law .",
+      "date": "Wed, 02 Dec 2026 18:01:00 +0000",
+      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2026/11/bloomberg_ai_compliance_thumb.jpg",
+      "source": "Above the Law",
+      "ts": 1796234460000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "Today",
+      "strong": true,
+      "promo": true
+    },
+    {
+      "title": "Legora’s Kyle Poe: AI's Impact on the Business of Law",
+      "link": "https://www.artificiallawyer.com/2026/12/02/legoras-kyle-poe-ais-impact-on-the-business-of-law/",
+      "desc": "Artificial Lawyer spoke to Kyle Poe, VP Legal Innovation at Legora, about how AI is changing the business of law, and the fast-growing company’s part",
+      "date": "Wed, 02 Dec 2026 08:42:14 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-08.13.17.png",
+      "source": "Artificial Lawyer",
+      "ts": 1796200934000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "AI Is Making Cyberattacks Faster. Can Your Law Firm Keep Up?",
       "link": "https://abovethelaw.com/2026/12/ai-is-making-cyberattacks-faster-can-your-law-firm-keep-up/",
@@ -12,7 +40,7 @@
       "ts": 1796161440000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -26,7 +54,7 @@
       "ts": 1796157600000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -40,7 +68,7 @@
       "ts": 1796154629000,
       "topic": "rules",
       "topicLabel": "Rules & ethics",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -54,7 +82,7 @@
       "ts": 1796137380000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -68,20 +96,6 @@
       "ts": 1796134036000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Today",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Legal Ethics Roundup: Martin Loses Ethics Bid, DOJ Corruption Prosecutions In Peril, AI Hallucination = Lawyer Suspension, Creative Court Filings, Alito v. Raskin, CA Lawyer Misconduct Surge More",
-      "link": "https://abovethelaw.com/2026/11/legal-ethics-roundup-martin-loses-ethics-bid-doj-corruption-prosecutions-in-peril-ai-hallucination-lawyer-suspension-creative-court-filings-alito-v-raskin-ca-lawyer-misconduct-surge-mor/",
-      "desc": "Your tour of all things related to lawyer and judicial ethics, with University of Houston law professor Renee Knake Jefferson. The post Legal Ethics Roundup: Martin Loses Ethics Bid, DOJ…",
-      "date": "Mon, 30 Nov 2026 17:59:00 +0000",
-      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2021/03/iStock-484137638-scaled.jpg",
-      "source": "Above the Law",
-      "ts": 1796061540000,
-      "topic": "rules",
-      "topicLabel": "Rules & ethics",
       "when": "Yesterday",
       "strong": true,
       "promo": false
@@ -96,7 +110,7 @@
       "ts": 1796049887000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Yesterday",
+      "when": "2 days ago",
       "strong": true,
       "promo": false
     },
@@ -110,7 +124,7 @@
       "ts": 1796037873000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Yesterday",
+      "when": "2 days ago",
       "strong": true,
       "promo": false
     },
@@ -124,21 +138,7 @@
       "ts": 1796025846000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Yesterday",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Charting Change in Legal: Why people matter more than ever in the age of AI",
-      "link": "https://legaltechnology.com/charting-change-in-legal-why-people-matter-more-than-ever-in-the-age-of-ai/",
-      "desc": "In the latest episode of Charting Change in Legal, Caroline Hill and Ari Kaplan explore one of the biggest themes shaping the legal sector today: how people, not just technology, [] The post…",
-      "date": "Fri, 27 Nov 2026 12:34:04 +0000",
-      "img": "https://legaltechnology.com/wp-content/uploads/2026/11/Charting-Change-In-Legal-9.png",
-      "source": "Legal IT Insider",
-      "ts": 1795782844000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
-      "when": "4 days ago",
+      "when": "2 days ago",
       "strong": true,
       "promo": false
     }
