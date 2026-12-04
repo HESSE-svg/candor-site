@@ -1,7 +1,35 @@
 {
-  "builtAt": "2026-12-04T08:01:25.856Z",
+  "builtAt": "2026-12-04T20:58:31.525Z",
   "count": 10,
   "items": [
+    {
+      "title": "ABA website remains offline amid ‘high volume’ of AI-powered malicious activity",
+      "link": "https://legaltechnology.com/aba-website-remains-offline-amid-high-volume-of-ai-powered-malicious-activity/",
+      "desc": "The American Bar Association's website remains down at the end of another week, with the US body reportedly having taken it offline on 24 November, citing a high volume of [] The post ABA website…",
+      "date": "Fri, 04 Dec 2026 17:28:15 +0000",
+      "img": "https://legaltechnology.com/wp-content/uploads/2026/08/Security.jpg",
+      "source": "Legal IT Insider",
+      "ts": 1796405295000,
+      "topic": "rules",
+      "topicLabel": "Rules & ethics",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
+    {
+      "title": "Simpson Thacher partners with Scale AI to build bespoke tools",
+      "link": "https://legaltechnology.com/simpson-thacher-partners-with-scale-ai-to-build-bespoke-tools/",
+      "desc": "US law firm Simpson Thacher Bartlett this week announced that it has partnered with Scale AI to develop bespoke artificial intelligence tools and is committing one million lawyer hours [] The post…",
+      "date": "Fri, 04 Dec 2026 14:28:59 +0000",
+      "img": "https://legaltechnology.com/wp-content/uploads/2026/12/simpson-scale.jpg",
+      "source": "Legal IT Insider",
+      "ts": 1796394539000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "Simpson Thacher’s AI Plan Comes With A Million-Hour Commitment",
       "link": "https://abovethelaw.com/2026/12/simpson-thachers-ai-plan-comes-with-a-million-hour-commitment/",
@@ -26,7 +54,7 @@
       "ts": 1796328780000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -40,7 +68,7 @@
       "ts": 1796320568000,
       "topic": "rules",
       "topicLabel": "Rules & ethics",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -54,23 +82,9 @@
       "ts": 1796298130000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Today",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "AI For Modern Compliance: A Practical Framework For Leaders",
-      "link": "https://abovethelaw.com/2026/11/ai-for-modern-compliance-a-practical-framework-for-leaders/",
-      "desc": "[Sponsored] How AI works in practice, and its quantifiable impact on compliance operations. The post AI For Modern Compliance: A Practical Framework For Leaders appeared first on Above the Law .",
-      "date": "Wed, 02 Dec 2026 18:01:00 +0000",
-      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2026/11/bloomberg_ai_compliance_thumb.jpg",
-      "source": "Above the Law",
-      "ts": 1796234460000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
       "when": "Yesterday",
       "strong": true,
-      "promo": true
+      "promo": false
     },
     {
       "title": "Legora’s Kyle Poe: AI's Impact on the Business of Law",
@@ -82,7 +96,7 @@
       "ts": 1796200934000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Yesterday",
+      "when": "2 days ago",
       "strong": true,
       "promo": false
     },
@@ -96,21 +110,7 @@
       "ts": 1796157600000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "2 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Orange Rag Legal Tech Clinic: AI risk , Correct isn't the same as complete",
-      "link": "https://legaltechnology.com/orange-rag-legal-tech-clinic-ai-risk-correct-isnt-the-same-as-complete/",
-      "desc": "By Stephen Brown, managing director, Lights-On Consulting The SRA and Law Society have recently issued guidance on AI governance. We tested some of the areas they don’t specifically address and []…",
-      "date": "Tue, 01 Dec 2026 19:50:29 +0000",
-      "img": "https://legaltechnology.com/wp-content/uploads/2026/11/Legal-Tech-Clinic.png",
-      "source": "Legal IT Insider",
-      "ts": 1796154629000,
-      "topic": "rules",
-      "topicLabel": "Rules & ethics",
-      "when": "2 days ago",
+      "when": "3 days ago",
       "strong": true,
       "promo": false
     },
@@ -124,21 +124,21 @@
       "ts": 1796134036000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "2 days ago",
+      "when": "3 days ago",
       "strong": true,
       "promo": false
     },
     {
-      "title": "AWS launches legal AI workspace: Early partners include Thomson Reuters, Harvey, Legora, DocuSign, Clio, and NetDocuments",
-      "link": "https://legaltechnology.com/aws-launches-legal-ai-workspace-early-partners-include-thomson-reuters-harvey-legora-docusign-clio-and-netdocuments/",
-      "desc": "Amazon Web Services has launched a legal-specific version of its AWS Quick AI workspace, bringing specialist legal applications and data into an environment in which lawyers can work with AI []…",
-      "date": "Mon, 30 Nov 2026 14:44:47 +0000",
-      "img": "https://legaltechnology.com/wp-content/uploads/2026/11/aws.jpg",
-      "source": "Legal IT Insider",
-      "ts": 1796049887000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "3 days ago",
+      "title": "AWS Quick Launches AI Workspace for Legal",
+      "link": "https://www.artificiallawyer.com/2026/11/30/aws-quick-launches-ai-workspace-for-legal/",
+      "desc": "Amazon’s AWS is launching an AI workspace built for specific industries, including legal, via its Quick platform for enterprise. This includes some of their own",
+      "date": "Mon, 30 Nov 2026 11:24:33 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-10.57.23.png",
+      "source": "Artificial Lawyer",
+      "ts": 1796037873000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "4 days ago",
       "strong": true,
       "promo": false
     }
