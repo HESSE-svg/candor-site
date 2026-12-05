@@ -1,7 +1,35 @@
 {
-  "builtAt": "2026-12-04T20:58:31.525Z",
+  "builtAt": "2026-12-05T08:00:16.054Z",
   "count": 10,
   "items": [
+    {
+      "title": "The 10th Circuit’s New AI Rules: Rules For Rules’ Sake?",
+      "link": "https://abovethelaw.com/2026/12/the-10th-circuits-new-ai-rules-rules-for-rules-sake/",
+      "desc": "Most rules directed toward AI are designed to help the courts more than the litigants. The post The 10th Circuit’s New AI Rules: Rules For Rules’ Sake? appeared first on Above the Law .",
+      "date": "Fri, 04 Dec 2026 22:34:00 +0000",
+      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2026/11/GettyImages-2263341733.jpg",
+      "source": "Above the Law",
+      "ts": 1796423640000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
+    {
+      "title": "Navigating legal drafting: A how-to guide for law firms using AI-powered tools",
+      "link": "https://blogs.thomsonreuters.com/legal-blog/navigating-legal-drafting-a-how-to-guide-for-law-firms-using-ai-powered-tools/",
+      "desc": "Legal professionals are constantly seeking ways to maximize efficiency and profitability in today's legal landscape, all while delivering exceptional The post Navigating legal drafting: A how-to…",
+      "date": "Fri, 04 Dec 2026 20:02:04 +0000",
+      "img": "https://blogs.thomsonreuters.com/legal-blog/wp-content/uploads/sites/19/2024/10/AdobeStock_594251627-min-scaled-400x225.webp",
+      "source": "Thomson Reuters",
+      "ts": 1796414524000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "ABA website remains offline amid ‘high volume’ of AI-powered malicious activity",
       "link": "https://legaltechnology.com/aba-website-remains-offline-amid-high-volume-of-ai-powered-malicious-activity/",
@@ -40,7 +68,7 @@
       "ts": 1796334240000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -111,34 +139,6 @@
       "topic": "business",
       "topicLabel": "Business of legal tech",
       "when": "3 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "In UChicago's AI Lab this Term, Students Won't Just Build A Product, They'll Launch A Startup",
-      "link": "https://www.lawnext.com/2026/12/in-uchicagos-ai-lab-this-term-students-wont-just-build-a-product-theyll-launch-a-startup.html",
-      "desc": "Last year, I wrote about how students in the University of Chicago Law School's inaugural AI Lab developed and launched LeaseChat, a free AI tool designed to help renters across the United States…",
-      "date": "Tue, 01 Dec 2026 14:07:16 +0000",
-      "img": "https://www.lawnext.com/wp-content/uploads/2026/11/ChicagoAILab-reatured.png",
-      "source": "LawNext",
-      "ts": 1796134036000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
-      "when": "3 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "AWS Quick Launches AI Workspace for Legal",
-      "link": "https://www.artificiallawyer.com/2026/11/30/aws-quick-launches-ai-workspace-for-legal/",
-      "desc": "Amazon’s AWS is launching an AI workspace built for specific industries, including legal, via its Quick platform for enterprise. This includes some of their own",
-      "date": "Mon, 30 Nov 2026 11:24:33 +0000",
-      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-10.57.23.png",
-      "source": "Artificial Lawyer",
-      "ts": 1796037873000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
-      "when": "4 days ago",
       "strong": true,
       "promo": false
     }
