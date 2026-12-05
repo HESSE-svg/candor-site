@@ -1,0 +1,200 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bit · tech secrets worth sending to a friend</title>
+<meta name="description" content="Bit is a small robot with four short reels a day: phone and computer secrets, tech news and developer tricks, every fact sourced.">
+<meta property="og:title" content="Bit · tech secrets worth sending to a friend">
+<meta property="og:description" content="Four short reels a day: phone and computer secrets, tech news and developer tricks, every fact sourced.">
+<meta property="og:image" content="https://candor.legal/assets/bit/first-dot-com.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#08080A">
+<link rel="canonical" href="https://candor.legal/bit">
+<link rel="icon" href="/assets/bit/bit.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#08080A;--panel:#111116;--line:#24242C;--ink:#F4F4F2;--mute:#9A9AA6;--mint:#7CF7C9;--lime:#C4FF48;--cyan:#60D6FF;--amber:#FFC450;--pink:#FF80C4;--violet:#B096FF;--red:#E2574C}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(900px 500px at 50% -10%,rgba(124,247,201,.12),transparent 70%)}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px;position:relative}
+  .mono{font:500 12px/1.4 "IBM Plex Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+  em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;color:var(--mint)}
+  h1,h2{font-weight:800;letter-spacing:-.025em;line-height:1.02;margin:0}
+  h2{font-size:clamp(32px,5vw,48px)}
+  .box{display:inline-block;padding:0 .18em;border:3px solid var(--mint);border-radius:10px;box-shadow:0 0 22px rgba(124,247,201,.35)}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--mint);color:#06110C;font-weight:800;font-size:17px;text-decoration:none;padding:15px 24px;border-radius:14px;transition:transform .15s,box-shadow .15s}
+  .btn:hover,.btn:focus-visible{transform:translateY(-2px);box-shadow:0 10px 30px rgba(124,247,201,.3)}
+  .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+  .btn[aria-disabled="true"]{background:#2A2A33;color:var(--mute);pointer-events:none}
+  section{padding:72px 0}
+
+  /* hero */
+  .hero{padding-top:56px;padding-bottom:40px;display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+  .hero h1{font-size:clamp(46px,8vw,86px)}
+  .hero p{font-size:19px;color:#CFCFD6;max-width:30em;margin:22px 0 30px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .bit{width:100%;max-width:340px;justify-self:center;filter:drop-shadow(0 30px 60px rgba(124,247,201,.18))}
+  .bit .eye{animation:blink 5s infinite;transform-origin:center;transform-box:fill-box}
+  .bit .ant{animation:glow 1.8s ease-in-out infinite alternate}
+  .bit .arm{animation:wave 2.4s ease-in-out infinite;transform-origin:20px 20px;transform-box:fill-box}
+  @keyframes blink{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+  @keyframes glow{from{opacity:.75}to{opacity:1;filter:drop-shadow(0 0 10px #E2574C)}}
+  @keyframes wave{0%,100%{transform:rotate(0)}50%{transform:rotate(-14deg)}}
+  @media (prefers-reduced-motion:reduce){.bit *{animation:none!important}}
+  .facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px}
+  .facts b{font-size:26px;font-weight:800;display:block}
+  .facts span{font-size:13px;color:var(--mute)}
+
+  /* reels */
+  .reels{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+  .reel{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:9/16;background:var(--panel);text-decoration:none}
+  .reel img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+  .reel:hover img,.reel:focus-visible img{transform:scale(1.04)}
+  .reel span{position:absolute;inset:auto 0 0 0;padding:40px 12px 12px;font-size:13.5px;font-weight:700;line-height:1.3;background:linear-gradient(transparent,rgba(0,0,0,.88))}
+  .more{margin-top:20px;color:var(--mute);font-size:15px}
+
+  /* series */
+  .series{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
+  .card h3{margin:10px 0 6px;font-size:21px;letter-spacing:-.01em}
+  .card p{margin:0;color:#BDBDC6;font-size:15.5px}
+  .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:middle}
+
+  /* how */
+  .how{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+  .how .card b{display:block;font-size:30px;font-weight:800;margin-bottom:6px}
+
+  /* studio offer */
+  .offer{border:1px solid #2E3B36;border-radius:26px;padding:44px;background:linear-gradient(160deg,#0F1A16,#0C0C10 55%);display:grid;grid-template-columns:1.1fr .9fr;gap:36px}
+  .offer h2{font-size:clamp(30px,4.4vw,44px)}
+  .offer p{color:#CFCFD6}
+  .offer ul{list-style:none;padding:0;margin:18px 0 0}
+  .offer li{padding:9px 0 9px 30px;border-top:1px solid #1E2A26;position:relative;font-size:15.5px}
+  .offer li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:7px;border-left:3px solid var(--mint);border-bottom:3px solid var(--mint);transform:rotate(-45deg)}
+  .term{background:#07070A;border:1px solid var(--line);border-radius:14px;padding:16px 18px;font:500 13.5px/1.7 "IBM Plex Mono",monospace;color:#CFCFD6;overflow:hidden}
+  .term .p{color:var(--mint)}
+  .term .c{color:var(--mute)}
+  .price{display:flex;align-items:baseline;gap:12px;margin:22px 0 14px}
+  .price b{font-size:44px;font-weight:800}
+  .price small{color:var(--mute)}
+  .fine{font-size:13px;color:var(--mute);margin-top:12px}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 46px;color:var(--mute);font-size:14px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+  footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid #3A3A44}
+  footer a:hover{border-color:var(--mint)}
+
+  @media (max-width:860px){
+    .hero{grid-template-columns:1fr;text-align:left}.bit{max-width:240px;grid-row:1}
+    .reels{grid-template-columns:repeat(2,1fr)}.series{grid-template-columns:1fr}.how{grid-template-columns:repeat(2,1fr)}
+    .offer{grid-template-columns:1fr;padding:28px}section{padding:56px 0}
+  }
+</style>
+</head><body>
+<main>
+<div class="wrap hero">
+  <div>
+    <div class="mono">Bit · four reels a day</div>
+    <h1 style="margin-top:14px">Tech secrets you'll <span class="box">send</span> to a friend.</h1>
+    <p>Bit is a small robot who finds the phone tricks, computer shortcuts, developer tips and tech news worth knowing, then says them in under 45 seconds. Every fact comes from a source he actually read.</p>
+    <div class="cta">
+      <a class="btn" href="https://www.instagram.com/candor.legal/" target="_blank" rel="noopener">Follow Bit on Instagram</a>
+      <a class="btn ghost" href="#studio">Build your own Bit</a>
+    </div>
+    <div class="facts">
+      <div><b>4</b><span>reels a day</span></div>
+      <div><b>&lt;45s</b><span>every reel</span></div>
+      <div><b>1</b><span>source per fact, at least</span></div>
+    </div>
+  </div>
+  <svg class="bit" viewBox="0 0 300 360" role="img" aria-label="Bit, a small white robot with a dark screen face, mint eyes and a red antenna light, waving">
+    <line x1="150" y1="58" x2="150" y2="22" stroke="#D9D6CF" stroke-width="6" stroke-linecap="round"/>
+    <circle class="ant" cx="150" cy="18" r="13" fill="#E2574C"/>
+    <rect x="54" y="56" width="192" height="158" rx="46" fill="#F2F0EB"/>
+    <rect x="76" y="78" width="148" height="112" rx="30" fill="#111116"/>
+    <ellipse class="eye" cx="122" cy="128" rx="15" ry="16" fill="#7CF7C9"/>
+    <ellipse class="eye" cx="178" cy="128" rx="15" ry="16" fill="#7CF7C9"/>
+    <path d="M132 160 q18 13 36 0" stroke="#7CF7C9" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <rect x="96" y="222" width="108" height="118" rx="34" fill="#E3E0D9"/>
+    <circle cx="150" cy="268" r="12" fill="#E2574C"/>
+    <rect x="80" y="232" width="20" height="80" rx="10" fill="#E3E0D9" transform="rotate(16 90 238)"/>
+    <g class="arm"><rect x="196" y="160" width="20" height="84" rx="10" fill="#E3E0D9" transform="rotate(28 206 238)"/></g>
+  </svg>
+</div>
+
+<section id="reels">
+  <div class="wrap">
+    <div class="mono">Latest reels</div>
+    <h2 style="margin-top:12px">Things you <em>didn't know</em> your stuff could do.</h2>
+    <div class="reels">
+      <a class="reel" href="https://www.instagram.com/reel/Dgiw6k3hYOR/" target="_blank" rel="noopener"><img src="/assets/bit/whatsapp-username-key.jpg" alt="Bit explains WhatsApp's new six-character key" loading="lazy" width="540" height="960"><span>WhatsApp is testing a six-character key</span></a>
+      <a class="reel" href="https://www.instagram.com/reel/DgiOPAhhNX3/" target="_blank" rel="noopener"><img src="/assets/bit/first-dot-com.jpg" alt="Bit tells the story of the first dot com" loading="lazy" width="540" height="960"><span>The first dot com is older than you think</span></a>
+      <a class="reel" href="https://www.instagram.com/reel/DgjFJWyxvLR/" target="_blank" rel="noopener"><img src="/assets/bit/doordash-ai-breach.jpg" alt="Bit in a hardhat explains the DoorDash data breach" loading="lazy" width="540" height="960"><span>What DoorDash says AI tools reached</span></a>
+      <a class="reel" href="https://www.instagram.com/reel/DgiEhZQOhua/" target="_blank" rel="noopener"><img src="/assets/bit/used-ps5-preorder.jpg" alt="Bit explains Sony's used PS5 pre-orders" loading="lazy" width="540" height="960"><span>Sony now takes pre-orders on used PS5s</span></a>
+    </div>
+    <p class="more">Tap one to watch it on Instagram. New ones at 7:15 a.m., 12:15, 5:15 and 8:15 p.m. ET.</p>
+  </div>
+</section>
+
+<section id="series">
+  <div class="wrap">
+    <div class="mono">The series</div>
+    <h2 style="margin-top:12px">Pick a <em>favourite.</em></h2>
+    <div class="series">
+      <div class="card"><span class="dot" style="background:var(--mint)"></span><span class="mono">Phones &amp; computers</span><h3>Change this tonight</h3><p>One setting on your phone or laptop that's worth changing before bed.</p></div>
+      <div class="card"><span class="dot" style="background:var(--amber)"></span><span class="mono">Hidden features</span><h3>Your phone does <em>that?</em></h3><p>The feature that's been on your phone for years, waiting for you to find it.</p></div>
+      <div class="card"><span class="dot" style="background:var(--pink)"></span><span class="mono">Free tools</span><h3>Free tools that feel illegal to know</h3><p>Really free, from a known maker, checked on its own official page.</p></div>
+      <div class="card"><span class="dot" style="background:var(--cyan)"></span><span class="mono">For developers</span><h3>The terminal trick you'll use daily</h3><p>Git, terminals, coding tools and AI agents, explained so anyone can follow the hook.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="mono">How Bit is made</div>
+    <h2 style="margin-top:12px">No camera. No editor. <em>All code.</em></h2>
+    <div class="how">
+      <div class="card"><b>Script</b><p>Three hooks get scored and the best one wins. Every number, menu path and command is checked against the official page.</p></div>
+      <div class="card"><b>Voice</b><p>Open-source voices run on our own computer: <a href="https://huggingface.co/hexgrad/Kokoro-82M" target="_blank" rel="noopener">Kokoro</a> for Bit and <a href="https://github.com/kyutai-labs/pocket-tts" target="_blank" rel="noopener">Pocket TTS</a> for Pip.</p></div>
+      <div class="card"><b>Picture</b><p>Every frame is drawn in code: a live stage, words that land as he says them, a new picture every few seconds.</p></div>
+      <div class="card"><b>Post</b><p>Each reel passes a checker, renders on its own and goes out on schedule through Instagram's official API.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="studio">
+  <div class="wrap">
+    <div class="offer">
+      <div>
+        <div class="mono" style="color:var(--mint)">The Bit Studio prompt</div>
+        <h2 style="margin-top:12px">Build your own <em>reel studio</em> in Claude Code.</h2>
+        <p>One long prompt that walks Claude Code through building the system behind Bit, step by step: your own character, your own look, reels written, voiced, animated and rendered on your own computer.</p>
+        <ul>
+          <li>An animated presenter look, drawn in code</li>
+          <li>Free, open-source voices that run on your PC</li>
+          <li>Hook scoring, beat timing and a checker before anything renders</li>
+          <li>Episode files, a renderer and a posting schedule</li>
+          <li>The rules we learned the hard way, from hooks to pauses</li>
+        </ul>
+      </div>
+      <div>
+        <div class="term" aria-hidden="true"><span class="c"># paste the prompt, then</span><br><span class="p">&gt;</span> make a reel about the phone setting nobody changes<br><span class="c">✓ hook scored 81 · 8 scenes · 28 s</span><br><span class="c">✓ voice · captions · render</span><br><span class="p">&gt;</span> reel.mp4 ready</div>
+        <div class="price"><b>Soon</b><small>one-time purchase</small></div>
+        <a class="btn" aria-disabled="true" href="#studio">Coming soon</a>
+        <p class="fine">You'll need Claude Code, Node and a computer that can run it. Bit himself, our music and our accounts aren't included: you build your own character. Bit is new, so this is the system, not a promise of followers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Bit is made by <a href="https://candor.legal">Candor</a>.</span>
+    <span>Voices: Kokoro (Apache 2.0) · Pocket TTS by Kyutai, &ldquo;alba&rdquo; by Alba MacKenna (CC BY 4.0)</span>
+  </div>
+</footer>
+</body></html>
