@@ -1,11 +1,12 @@
 <!doctype html><html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bit · one prompt builds a robot that posts 4 reels a day</title>
-<meta name="description" content="A $29 prompt that has your AI coding assistant build an animated reel studio like Bit's. Bit is a small robot who posts four tech reels a day, all written, voiced, animated and rendered by code.">
-<meta property="og:title" content="One prompt. A robot that posts 4 reels a day.">
-<meta property="og:description" content="Bit posts four tech reels a day with no camera and no editor. A $29 prompt has your AI coding assistant build a studio like his.">
+<title>The Bit Studio prompt: a hands-off AI reel studio in one prompt</title>
+<meta name="description" content="One prompt turns your AI coding assistant into a reel studio that writes, voices, animates, renders and posts for you, on autopilot. $29 one-time, 7-day money-back guarantee.">
+<meta property="og:title" content="The Bit Studio prompt: a hands-off AI reel studio in one prompt">
+<meta property="og:description" content="Type one line, get a finished reel, every day, on autopilot. Bit posts 4 reels a day on this exact system. $29 one-time, 7-day money-back guarantee.">
 <meta property="og:image" content="https://candor.legal/assets/bit/first-dot-com.jpg">
+<meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#08080A">
 <link rel="canonical" href="https://candor.legal/bit">
@@ -13,27 +14,34 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#08080A;--panel:#111116;--line:#24242C;--ink:#F4F4F2;--mute:#9A9AA6;--mint:#7CF7C9;--lime:#C4FF48;--cyan:#60D6FF;--amber:#FFC450;--pink:#FF80C4;--violet:#B096FF;--red:#E2574C;--paper:#F3F1EC;--pink-ink:#111116;--deep:#0E9F6E;--deeper:#0B7A54;--c:48px}
+  :root{--bg:#08080A;--panel:#111116;--line:#24242C;--ink:#F4F4F2;--mute:#9A9AA6;--mint:#7CF7C9;--lime:#C4FF48;--cyan:#60D6FF;--amber:#FFC450;--pink:#FF80C4;--violet:#B096FF;--red:#E2574C;--paper:#F3F1EC;--deep:#0E9F6E;--deeper:#0B7A54;--c:48px}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth;overflow-x:clip}
   body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
   a{color:inherit}
+  [id]{scroll-margin-top:64px}
   :focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:4px}
   .paper :focus-visible{outline-color:#0A5C8A}
   .skip{position:absolute;left:12px;top:-60px;background:var(--mint);color:#06110C;padding:10px 16px;border-radius:8px;font-weight:800;z-index:99}
-  .skip:focus{top:12px}
+  .skip:focus{top:52px}
   .wrap{max-width:1180px;margin:0 auto;padding:0 22px;position:relative}
   .mono{font:500 12px/1.4 "IBM Plex Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+  .eye{margin-bottom:20px}
   em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;color:var(--mint);letter-spacing:0}
   h1,h2,h3{font-weight:800;letter-spacing:-.035em;line-height:1;margin:0}
   h2{font-size:clamp(36px,6vw,76px)}
   h2 em{font-size:1.08em}
   p{margin:0}
+  .lede{font-size:clamp(18px,2vw,22px);color:#D0D0D8;max-width:34em;margin-top:26px}
+  .paper .lede{color:#33333B}
   .box{display:inline-block;padding:0 .16em .04em;border:3px solid var(--mint);border-radius:12px;box-shadow:0 0 26px rgba(124,247,201,.4),inset 0 0 18px rgba(124,247,201,.12)}
-  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--mint);color:#06110C;font-weight:800;font-size:17px;text-decoration:none;padding:16px 26px;border-radius:14px;transition:transform .15s,box-shadow .15s}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--mint);color:#06110C;font-weight:800;font-size:17px;text-decoration:none;padding:16px 26px;border-radius:14px;transition:transform .15s,box-shadow .15s}
   .btn:hover,.btn:focus-visible{transform:translateY(-3px);box-shadow:0 12px 34px rgba(124,247,201,.35)}
   .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid #3A3A46}
   .btn.ghost:hover{border-color:var(--mint);box-shadow:none}
+  .btn.big{font-size:20px;padding:20px 32px}
+  .btn.dark{background:#06110C;color:var(--mint)}
+  .btn.dark:hover,.btn.dark:focus-visible{box-shadow:0 12px 34px rgba(6,17,12,.35)}
   section{padding:96px 0;position:relative}
   .paper{background:var(--paper);color:#111116}
   .paper em{color:var(--deep)}
@@ -42,23 +50,28 @@
   .dots{background-image:radial-gradient(rgba(255,255,255,.1) 1.2px,transparent 1.2px);background-size:24px 24px}
   .cut{--c:48px;clip-path:polygon(0 var(--c),100% 0,100% calc(100% - var(--c)),0 100%);margin:calc(var(--c)*-1) 0;padding:calc(var(--c) + 80px) 0;z-index:2}
   .cutb{clip-path:polygon(0 0,100% 0,100% calc(100% - var(--c)),0 100%);margin-bottom:calc(var(--c)*-1);padding-bottom:calc(var(--c) + 80px);z-index:2}
-  .lab{display:flex;align-items:center;gap:14px;margin-bottom:22px}
-  .lab .n{font:800 clamp(44px,7vw,72px)/1 Inter,sans-serif;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:2px var(--mint)}
-  .paper .lab .n{-webkit-text-stroke-color:var(--deep)}
-  .lab span:last-child{font:500 13px/1.3 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase}
   .rv{}
   .js .rv{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}
   .js .rv.in{opacity:1;transform:none}
 
+  /* sticky bar */
+  .bar{position:sticky;top:0;z-index:60;background:var(--mint);color:#06110C;border-bottom:2px solid #06110C}
+  .bar .wrap{display:flex;align-items:center;justify-content:center;gap:16px;min-height:42px;padding-top:6px;padding-bottom:6px;flex-wrap:wrap}
+  .bar span{font-weight:800;font-size:14px;letter-spacing:-.01em}
+  .bar a{font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;background:#06110C;color:var(--mint);text-decoration:none;padding:8px 14px;border-radius:99px}
+
   /* hero */
-  .hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:70px 0 90px;overflow:clip;
+  .hero{min-height:calc(100vh - 42px);min-height:calc(100svh - 42px);display:flex;align-items:center;padding:70px 0 100px;overflow:clip;
     background:radial-gradient(700px 520px at 75% 50%,rgba(124,247,201,.16),transparent 70%),radial-gradient(500px 400px at 5% 0%,rgba(176,150,255,.12),transparent 70%),
     linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/56px 56px,linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/56px 56px,var(--bg)}
   .hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;width:100%}
-  .hero h1{font-size:clamp(46px,7.4vw,100px);margin-top:20px}
+  .hero h1{font-size:clamp(40px,6.6vw,92px);margin-top:4px;line-height:1.02}
   .hero h1 .box{margin:0 .04em}
-  .hero .sub{font-size:clamp(17px,1.8vw,21px);color:#D0D0D8;max-width:30em;margin:26px 0 34px}
+  .hero .sub{font-size:clamp(17px,1.8vw,21px);color:#D0D0D8;max-width:31em;margin:26px 0 34px}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .trust{display:flex;flex-wrap:wrap;gap:8px 20px;list-style:none;margin:26px 0 0;padding:0}
+  .trust li{font:500 12px/1.4 "IBM Plex Mono",monospace;letter-spacing:.06em;color:var(--mute);padding-left:20px;position:relative}
+  .trust li::before{content:"";position:absolute;left:2px;top:3px;width:10px;height:5px;border-left:2px solid var(--mint);border-bottom:2px solid var(--mint);transform:rotate(-45deg)}
   .stage{position:relative;justify-self:center;width:270px;margin-right:60px}
   .phone{position:relative;z-index:2;width:270px;aspect-ratio:9/19;border:10px solid #1B1B22;border-radius:42px;background:#000;overflow:hidden;box-shadow:0 0 0 2px #34343F,0 40px 90px rgba(0,0,0,.6),0 0 80px rgba(124,247,201,.22);transform:rotate(2.5deg)}
   .phone::before{content:"";position:absolute;z-index:3;top:8px;left:50%;width:84px;height:22px;margin-left:-42px;border-radius:14px;background:#000}
@@ -67,19 +80,63 @@
   .peek .eye{animation:blink 5s infinite;transform-origin:center;transform-box:fill-box}
   .peek .ant{animation:glow 1.8s ease-in-out infinite alternate}
   .peek .arm{animation:wave 2.4s ease-in-out infinite;transform-origin:20px 20px;transform-box:fill-box}
+  .fl{position:absolute;z-index:4;display:inline-flex;align-items:center;gap:8px;background:#0E0E13;border:1.5px solid var(--mint);color:var(--ink);border-radius:99px;padding:9px 14px;font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.04em;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.5),0 0 24px rgba(124,247,201,.25);animation:float 4s ease-in-out infinite}
+  .fl b{color:var(--mint);font-weight:500}
+  .fl.a{left:-64px;top:70px}
+  .fl.b{left:-44px;bottom:90px;border-color:var(--lime);animation-delay:-2s}
+  .fl.b b{color:var(--lime)}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
   @keyframes blink{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
   @keyframes glow{from{opacity:.75}to{opacity:1;filter:drop-shadow(0 0 10px #E2574C)}}
   @keyframes wave{0%,100%{transform:rotate(0)}50%{transform:rotate(-14deg)}}
 
-  /* marquee */
-  .marq{background:var(--mint);color:#06110C;overflow:hidden;white-space:nowrap;padding:18px 0;position:relative;z-index:1;border-block:3px solid #06110C}
-  .marq .tr{display:flex;width:max-content;animation:scroll 38s linear infinite}
-  .marq:hover .tr{animation-play-state:paused}
-  .marq span{font:500 16px/1 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;padding-right:.9em}
-  @keyframes scroll{to{transform:translateX(-50%)}}
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:52px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:28px 26px 24px;display:flex;flex-direction:column;gap:12px}
+  .stat b{font-weight:800;font-size:clamp(52px,7vw,92px);line-height:.95;letter-spacing:-.06em}
+  .stat p{font-size:17px;color:#E2E2E8;flex:1}
+  .stat a{font:500 11.5px/1.4 "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);text-decoration:none;border-bottom:1px solid #3A3A44;align-self:flex-start;padding-bottom:2px}
+  .stat a:hover{color:var(--mint);border-color:var(--mint)}
+  .stat:nth-child(1) b{color:var(--mint)}.stat:nth-child(2) b{color:var(--lime)}.stat:nth-child(3) b{color:var(--cyan)}.stat:nth-child(4) b{color:var(--amber)}.stat:nth-child(5) b{color:var(--pink)}.stat:nth-child(6) b{color:var(--violet)}
+  .punch{margin-top:44px;font-size:clamp(20px,2.6vw,30px);font-weight:700;letter-spacing:-.02em;line-height:1.25;max-width:28em}
+
+  /* timeline chart */
+  .chart{margin-top:48px;background:#fff;border:2px solid #111116;border-radius:22px;box-shadow:6px 6px 0 #111116;padding:22px 22px 26px}
+  .chart svg{display:block;width:100%;height:auto}
+  .chart .cv{fill:none;stroke:#111116;stroke-width:4;stroke-linecap:round}
+  .chart .ar{fill:url(#ag)}
+  .chart .ax{stroke:#C9C6BE;stroke-width:2}
+  .chart .ring{fill:var(--deep);opacity:.35;transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-out infinite}
+  @keyframes pulse{0%{transform:scale(1);opacity:.5}100%{transform:scale(3.2);opacity:0}}
+  .pts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px;list-style:none;padding:0}
+  .pts li{border-top:3px solid #111116;padding-top:14px;position:relative}
+  .pts li::before{content:"";position:absolute;top:-10px;left:0;width:17px;height:17px;border-radius:50%;border:3px solid #111116;background:#fff}
+  .pts li.here::before{background:var(--deep)}
+  .pts li.mid::before{background:var(--amber)}
+  .pts li.late::before{background:var(--red)}
+  .pts .tag{display:inline-block;font:500 11px/1 "IBM Plex Mono",monospace;letter-spacing:.14em;background:var(--deep);color:#fff;padding:6px 9px;border-radius:99px;margin:6px 0 8px}
+  .pts h3{font-size:22px;letter-spacing:-.02em;margin-top:8px}
+  .pts .here h3{margin-top:0}
+  .pts p{font-size:15px;color:#33333B;margin-top:6px}
+  .bet{display:block;margin-top:18px}
+  .punch.p2{color:#111116}
+
+  /* waste */
+  .bad{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;list-style:none;margin:52px 0 0;padding:0}
+  .bad li{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:26px 24px 28px;font-size:19px;font-weight:700;letter-spacing:-.01em;line-height:1.35;color:#E8E8EE}
+  .bad li::before{content:"×";display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px;background:rgba(226,87,76,.14);border:1.5px solid var(--red);color:var(--red);font:800 28px/1 Inter,sans-serif;margin-bottom:18px}
+
+  /* day timeline */
+  .day{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin:52px 0 0;padding:0}
+  .day li{border-top:3px solid #111116;padding-top:18px;position:relative}
+  .day li::before{content:"";position:absolute;top:-10px;left:0;width:17px;height:17px;border-radius:50%;background:var(--mint);border:3px solid #111116}
+  .day .t{font:500 11.5px/1.35 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#55555F;display:block;margin-bottom:6px}
+  .day h3{font-size:19px;letter-spacing:-.02em;margin-bottom:6px}
+  .day p{font-size:14px;line-height:1.45;color:#3A3A44}
+  .sub2{margin-top:64px;font:500 13px/1.3 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#55555F}
 
   /* pipeline */
-  .pipe{list-style:none;margin:52px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:26px}
+  .pipe{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:26px}
   .pipe li{position:relative;background:#fff;border:2px solid #111116;border-radius:18px;padding:16px;box-shadow:5px 5px 0 #111116;display:flex;flex-direction:column;gap:12px}
   .pipe li:not(:last-child)::after{content:"";position:absolute;top:58px;right:-26px;width:26px;height:2px;background:#111116}
   .pipe li:not(:last-child)::before{content:"";position:absolute;top:53px;right:-27px;width:9px;height:9px;border-top:2px solid #111116;border-right:2px solid #111116;transform:rotate(45deg)}
@@ -115,49 +172,52 @@
   .reel:hover,.reel:focus-visible{transform:translateY(-12px) rotate(-1.8deg);border-color:var(--mint);box-shadow:0 30px 70px rgba(124,247,201,.22)}
   .reel:nth-child(even):hover,.reel:nth-child(even):focus-visible{transform:translateY(-12px) rotate(1.8deg)}
   .reel img,.reel video{width:100%;height:100%;object-fit:cover;display:block}
-  .reel span{position:absolute;inset:auto 0 0 0;padding:50px 14px 16px;font-size:14.5px;font-weight:700;line-height:1.3;background:linear-gradient(transparent,rgba(0,0,0,.9))}
+  .reel>span{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;padding:0!important;background:none!important}
   .more{margin-top:46px;color:var(--mute);font-size:16px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
   .more a{color:var(--mint);font-weight:700}
-
-  /* numbers */
-  .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line)}
-  .num{padding:34px 8px 34px 0;border-bottom:1px solid var(--line)}
-  .num b{display:block;font-weight:800;font-size:clamp(76px,12vw,168px);line-height:.9;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
+  .nums{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line)}
+  .num{padding:28px 8px 10px 0}
+  .num b{display:block;font-weight:800;font-size:clamp(46px,6vw,84px);line-height:.9;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
   .num span{display:block;margin-top:10px}
   .num:nth-child(1) b{color:var(--mint)}.num:nth-child(2) b{color:var(--lime)}.num:nth-child(3) b{color:var(--cyan)}.num:nth-child(4) b{color:var(--amber)}.num:nth-child(5) b{color:var(--pink)}.num:nth-child(6) b{color:var(--violet)}
 
-  /* works with */
-  .chips{display:flex;flex-wrap:wrap;gap:12px;margin:44px 0 28px;padding:0;list-style:none}
-  .chips li{font:800 clamp(18px,2.4vw,26px)/1 Inter,sans-serif;letter-spacing:-.02em;padding:16px 24px;border:2px solid #111116;border-radius:99px;background:#fff;box-shadow:4px 4px 0 #111116;transition:transform .15s}
-  .chips li:hover{transform:translate(-2px,-2px)}
-  .chips li:nth-child(1){background:#C9F7E4}.chips li:nth-child(2){background:#D5F1FF}.chips li:nth-child(3){background:#FFE9B8}.chips li:nth-child(4){background:#FFD6EC}.chips li:nth-child(5){background:#E3DAFF}
-  .honest{max-width:36em;font-size:18px;color:#33333B;border-left:4px solid var(--deep);padding-left:18px}
+  /* what you get */
+  .get{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:16px;counter-reset:g}
+  .get li{counter-increment:g;background:#fff;border:2px solid #111116;border-radius:16px;box-shadow:4px 4px 0 #111116;padding:16px 18px 16px 70px;position:relative;font-size:16.5px;line-height:1.4;min-height:72px;display:flex;align-items:center}
+  .get li::before{content:counter(g,decimal-leading-zero);position:absolute;left:16px;top:50%;transform:translateY(-50%);font:800 28px/1 Inter,sans-serif;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px var(--deep)}
+  .get li.auto{grid-column:1/-1;background:#C9F7E4}
+  .get b{font-weight:800}
+  .cmp{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+  .cmp div{border:2px solid #111116;border-radius:16px;padding:20px 20px 22px;background:#fff}
+  .cmp div.win{background:#111116;color:#F4F4F2;box-shadow:0 0 0 3px var(--mint)}
+  .cmp .mono{display:block;margin-bottom:8px}
+  .cmp div.win .mono{color:var(--mint)}
+  .cmp b{font-size:20px;letter-spacing:-.02em;font-weight:800;line-height:1.2;display:block}
 
   /* offer */
-  .offer{border:2px solid transparent;border-radius:30px;padding:clamp(24px,4.5vw,56px);display:grid;grid-template-columns:1.05fr .95fr;gap:44px;margin-top:44px;
+  .offer{border:2px solid transparent;border-radius:30px;padding:clamp(24px,4.5vw,56px);display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:44px;
     background:linear-gradient(160deg,#0E1A16,#0A0A0E 60%) padding-box,linear-gradient(135deg,var(--mint),var(--cyan),var(--violet),var(--pink)) border-box;box-shadow:0 0 90px rgba(124,247,201,.2),0 0 0 1px rgba(124,247,201,.12)}
-  .offer ul{list-style:none;padding:0;margin:0}
-  .offer li{padding:14px 0 14px 38px;border-top:1px solid #1F2C27;position:relative;font-size:16.5px;color:#E2E2E8}
-  .offer li:first-child{border-top:0}
-  .offer li::before{content:"";position:absolute;left:6px;top:20px;width:14px;height:8px;border-left:3px solid var(--mint);border-bottom:3px solid var(--mint);transform:rotate(-45deg)}
   .term{background:#050508;border:1px solid var(--line);border-radius:14px;padding:16px 18px 18px;font:500 13.5px/1.75 "IBM Plex Mono",monospace;color:#CFCFD6;min-height:160px}
-  .term .bar{display:flex;gap:6px;margin-bottom:10px}
-  .term .bar i{width:10px;height:10px;border-radius:50%;background:#2E2E38}
+  .term .bar2{display:flex;gap:6px;margin-bottom:10px}
+  .term .bar2 i{width:10px;height:10px;border-radius:50%;background:#2E2E38}
   .tl{display:block;min-height:1.75em;overflow-wrap:anywhere}
   .tl.u{color:var(--ink)}.tl.o{color:var(--mint)}
   .tl.cur::after{content:"";display:inline-block;width:8px;height:14px;background:var(--mint);vertical-align:-2px;margin-left:3px;animation:blinkc 1s steps(1) infinite}
-  .price{display:flex;align-items:baseline;gap:14px;margin:26px 0 16px;flex-wrap:wrap}
-  .price b{font-size:84px;font-weight:800;letter-spacing:-.05em;line-height:1;color:var(--mint);text-shadow:0 0 40px rgba(124,247,201,.4)}
+  .price{display:flex;align-items:baseline;gap:16px;margin:0 0 6px;flex-wrap:wrap}
+  .price b{font-size:96px;font-weight:800;letter-spacing:-.05em;line-height:1;color:var(--mint);text-shadow:0 0 40px rgba(124,247,201,.4)}
+  .price s{font-size:30px;font-weight:800;color:var(--mute);text-decoration-thickness:3px;text-decoration-color:var(--red)}
   .price small{color:var(--mute);font-size:15px}
-  .buy{width:100%;justify-content:center;font-size:20px;padding:20px 26px}
-  .fine{font-size:13.5px;color:var(--mute);margin-top:14px;line-height:1.55}
+  .buy{width:100%;font-size:20px;padding:20px 26px;margin-top:20px}
+  .guar{display:flex;align-items:center;gap:14px;margin-top:20px;padding:14px 16px;border:1.5px dashed var(--mint);border-radius:16px;font-weight:700;font-size:15.5px;line-height:1.3}
+  .guar svg{flex:none;width:38px;height:38px}
+  .guar small{display:block;font-weight:400;color:var(--mute);font-size:13.5px;margin-top:2px}
+  .fine{font-size:13.5px;color:var(--mute);margin-top:18px;line-height:1.6}
+  .fine+.fine{margin-top:10px}
 
   /* builder */
   .story{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
   .story .txt p{font-size:19px;color:#25252C;margin-bottom:18px;max-width:34em}
   .sign{font:italic 400 44px/1 "Instrument Serif",serif;color:var(--deeper)}
-  .built{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;padding:0;list-style:none}
-  .built li{font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;padding:10px 14px;border:2px solid #111116;border-radius:8px;background:#fff}
 
   /* faq */
   .faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
@@ -169,6 +229,19 @@
   details[open] summary::after{transform:rotate(45deg)}
   details p{padding:0 44px 26px 0;color:#C4C4CC}
 
+  /* final cta */
+  .final{background:radial-gradient(600px 400px at 85% 10%,rgba(255,255,255,.45),transparent 70%),linear-gradient(135deg,#7CF7C9,#60D6FF 70%,#B096FF);color:#06110C;padding-top:calc(var(--c) + 90px);padding-bottom:110px}
+  .final .mono{color:#06110C}
+  .final h2{font-size:clamp(46px,9vw,130px);line-height:.95}
+  .final h2 em{color:#06110C}
+  .final .lede{color:#0B2A20}
+  .mini{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;list-style:none;margin:36px 0 38px;padding:0}
+  .mini li{font:500 12.5px/1.2 "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;padding:10px 14px;border:2px solid #06110C;border-radius:99px}
+  .mini li.here{background:#06110C;color:var(--mint)}
+  .mini li.here::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--mint);margin-right:8px;animation:blinkc 1.4s steps(1) infinite}
+  .mini li+li::after{content:none}
+  .final .small{font:500 12px/1.5 "IBM Plex Mono",monospace;letter-spacing:.06em;margin-top:18px;color:#0B2A20}
+
   footer{border-top:1px solid var(--line);padding:30px 0 46px;color:var(--mute);font-size:14px;position:relative;z-index:3;background:var(--bg)}
   footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid #3A3A44}
@@ -177,48 +250,60 @@
   @media (max-width:1100px){
     .pipe{grid-template-columns:repeat(3,1fr)}
     .pipe li::after,.pipe li::before{display:none!important}
+    .day{grid-template-columns:repeat(3,1fr);row-gap:40px}
+    .nums{grid-template-columns:repeat(3,1fr)}
   }
   @media (max-width:860px){
     :root{--c:24px}.cut{--c:24px}.cutb{--c:24px}
     section{padding:64px 0}.cut{padding:calc(var(--c) + 56px) 0}.cutb{padding-bottom:calc(var(--c) + 56px)}
-    .hero{min-height:0;padding:48px 0 70px}
+    .final{padding-top:calc(var(--c) + 64px);padding-bottom:80px}
+    .hero{min-height:0;padding:44px 0 80px}
     .hero .wrap{grid-template-columns:1fr;gap:56px}
     .stage{width:210px;margin-right:56px}.phone{width:210px;border-width:8px;border-radius:34px}.peek{width:140px;right:-96px;bottom:24px}
-    .reels{grid-template-columns:repeat(2,1fr);gap:14px}.reel{border-radius:22px}.reel span{font-size:13px}
-    .nums{grid-template-columns:repeat(2,1fr)}
+    .fl.a{left:-40px;top:50px}.fl.b{left:-30px;bottom:70px}
+    .reels{grid-template-columns:repeat(2,1fr);gap:14px}.reel{border-radius:22px}
+    .stats,.bad,.pts,.cmp{grid-template-columns:1fr}
+    .stats{gap:14px}
+    .get{grid-template-columns:1fr}
     .offer,.story,.faq{grid-template-columns:1fr;gap:34px}
-    .price b{font-size:68px}
-    .marq span{font-size:14px}
+    .price b{font-size:76px}
   }
   @media (max-width:700px){
     .pipe{grid-template-columns:1fr;gap:34px}
-    .pipe li{flex-direction:column}
     .pipe li:not(:last-child)::after{display:block!important;top:auto;bottom:-34px;right:auto;left:50%;width:2px;height:34px}
     .ill{height:84px}
     summary{font-size:18px}
+    .day{grid-template-columns:1fr;row-gap:26px}
+    .day li{border-top:0;border-left:3px solid #111116;padding:0 0 0 24px}
+    .day li::before{top:2px;left:-10px}
+    .nums{grid-template-columns:repeat(2,1fr)}
+    .bar span{font-size:13px}
+    .btn.big{width:100%}
+    .cta .btn{width:100%}
   }
   @media (prefers-reduced-motion:reduce){
     *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
     .js .rv{opacity:1;transform:none}
-    .marq{overflow-x:hidden}
   }
-  /* reel covers already carry their own words: keep the caption for screen readers only */
-  .reel>span{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;padding:0!important;background:none!important}
 </style>
 </head><body>
-<a class="skip" href="#get">Skip to the prompt</a>
+<a class="skip" href="#buy">Skip to the offer</a>
+<div class="bar"><div class="wrap"><span>Launch price $29 · going to $49 later</span><a href="#buy">Get it</a></div></div>
 <main>
 
 <section class="hero" aria-labelledby="h1">
   <div class="wrap">
     <div>
-      <div class="mono">Bit · an AI-built reel studio</div>
-      <h1 id="h1">One prompt. A robot that posts <span class="box">4 reels</span> a day.</h1>
-      <p class="sub">Every reel is written, voiced, animated and rendered by code that AI built. No camera, no editor.</p>
+      <div class="mono eye">The Bit Studio prompt</div>
+      <h1 id="h1">Type one line. Get a finished reel. <span class="box">Every day.</span> On autopilot.</h1>
+      <p class="sub">One prompt turns your AI coding assistant into a hands-off reel studio that writes, voices, animates, renders and posts for you.</p>
       <div class="cta">
-        <a class="btn" href="#get">Get the prompt · $29</a>
-        <a class="btn ghost" href="#reels">Watch Bit</a>
+        <a class="btn big" href="https://buy.stripe.com/fZu9AT5LY4xD9kVeqV3wQ0c" target="_blank" rel="noopener">Get the prompt · $29</a>
+        <a class="btn ghost big" href="#how">See it work</a>
       </div>
+      <ul class="trust">
+        <li>One-time payment</li><li>7-day money-back guarantee</li><li>Works with Claude Code, Cursor, Codex and more</li>
+      </ul>
     </div>
     <div class="stage">
       <svg class="peek" viewBox="0 0 300 360" role="img" aria-label="Bit, a small white robot with a dark screen face, mint eyes and a red antenna light, waving">
@@ -234,22 +319,82 @@
         <rect x="80" y="232" width="20" height="80" rx="10" fill="#E3E0D9" transform="rotate(16 90 238)"/>
         <g class="arm"><rect x="196" y="160" width="20" height="84" rx="10" fill="#E3E0D9" transform="rotate(28 206 238)"/></g>
       </svg>
-      <div class="phone"><video src="/assets/bit/reel-whatsapp.mp4" poster="/assets/bit/whatsapp-username-key.jpg" muted autoplay loop playsinline preload="metadata" aria-label="Bit explains WhatsApp's new six-character key"></video></div>
+      <div class="phone"><video src="/assets/bit/reel-whatsapp.mp4" poster="/assets/bit/whatsapp-username-key.jpg" muted autoplay loop playsinline preload="metadata" aria-label="A reel made by the system: Bit explains WhatsApp's new six-character key"></video></div>
+      <span class="fl a"><b>&#10003;</b> Posted 5:15 PM</span>
+      <span class="fl b">Hook score <b>81</b></span>
     </div>
   </div>
 </section>
 
-<div class="marq" aria-label="Topics Bit has covered">
-  <div class="tr">
-    <div aria-hidden="false"><span>Git reflog · Gmail undo send · Offline AI on your laptop · WhatsApp's new key · The first dot com · Windows text shortcuts · Hidden phone settings ·</span><span>Git reflog · Gmail undo send · Offline AI on your laptop · WhatsApp's new key · The first dot com · Windows text shortcuts · Hidden phone settings ·</span></div>
-    <div aria-hidden="true"><span>Git reflog · Gmail undo send · Offline AI on your laptop · WhatsApp's new key · The first dot com · Windows text shortcuts · Hidden phone settings ·</span><span>Git reflog · Gmail undo send · Offline AI on your laptop · WhatsApp's new key · The first dot com · Windows text shortcuts · Hidden phone settings ·</span></div>
-  </div>
-</div>
-
-<section class="paper cutb" id="pipeline" aria-labelledby="h-pipe">
+<section id="numbers" aria-labelledby="h-nums" style="background:linear-gradient(180deg,#0C0C10,#08080A)">
   <div class="wrap">
-    <p class="lab"><span class="n" aria-hidden="true">01</span><span>/ The pipeline</span></p>
-    <h2 id="h-pipe" class="rv">From <span class="box">one line</span> to a finished <em>reel.</em></h2>
+    <p class="mono eye">Why this, why now</p>
+    <h2 id="h-nums" class="rv">The numbers behind <em>the moment.</em></h2>
+    <div class="stats rv">
+      <div class="stat"><b>200B</b><p>daily views on YouTube Shorts.</p><a href="https://blog.youtube/inside-youtube/the-future-of-youtube-2026/" target="_blank" rel="noopener">Source: YouTube, Jan 2026</a></div>
+      <div class="stat"><b>1M+</b><p>channels a day using YouTube's AI creation tools (December 2025 average).</p><a href="https://blog.youtube/inside-youtube/the-future-of-youtube-2026/" target="_blank" rel="noopener">Source: YouTube, Jan 2026</a></div>
+      <div class="stat"><b>$50B+</b><p>Instagram Reels' annual revenue run rate, per Mark Zuckerberg.</p><a href="https://www.tubefilter.com/2025/10/30/meta-reels-ad-revenue-q3-2025-earnings-report/amp/" target="_blank" rel="noopener">Source: Tubefilter, Oct 2025</a></div>
+      <div class="stat"><b>3B</b><p>people use Instagram every month.</p><a href="https://techcrunch.com/2025/09/24/instagram-now-has-3-billion-monthly-active-users-will-test-features-to-help-users-control-their-feeds" target="_blank" rel="noopener">Source: TechCrunch, Sep 2025</a></div>
+      <div class="stat"><b>$200M</b><p>HeyGen's annual recurring revenue, doubled in 8 months.</p><a href="https://www.heygen.com/blog/heygen-surpasses-200m-arr" target="_blank" rel="noopener">Source: HeyGen, Jun 2026</a></div>
+      <div class="stat"><b>$1B</b><p>Higgsfield's annualized revenue run rate, about 20x in a year.</p><a href="https://higgsfield.ai/blog/higgsfield-1b-annualized-revenue-run-rate" target="_blank" rel="noopener">Source: Higgsfield, Sep 2026</a></div>
+    </div>
+    <p class="punch rv">Short-form video is where the attention is, and AI video is where the money's moving. The tools got good this year.</p>
+  </div>
+</section>
+
+<section class="paper cut" id="window" aria-labelledby="h-win">
+  <div class="wrap">
+    <p class="mono eye">Why now: the timeline</p>
+    <h2 id="h-win" class="rv">The window is open. <em>For now.</em></h2>
+    <div class="chart rv">
+      <svg viewBox="0 0 800 300" role="img" aria-label="A rising curve of AI reel adoption from left to right, with three marked points: 2026 early, 2027 crowded, and after that saturated.">
+        <defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7CF7C9" stop-opacity=".55"/><stop offset="1" stop-color="#7CF7C9" stop-opacity="0"/></linearGradient></defs>
+        <line class="ax" x1="30" y1="285" x2="780" y2="285"/>
+        <path class="ar" d="M40 280 C300 270 450 40 760 30 L760 285 L40 285 Z"/>
+        <path class="cv" d="M40 280 C300 270 450 40 760 30"/>
+        <circle class="ring" cx="185" cy="251" r="9"/>
+        <circle cx="185" cy="251" r="11" fill="#0E9F6E" stroke="#111116" stroke-width="3"/>
+        <circle cx="381" cy="155" r="11" fill="#FFC450" stroke="#111116" stroke-width="3"/>
+        <circle cx="630" cy="48" r="11" fill="#E2574C" stroke="#111116" stroke-width="3"/>
+      </svg>
+      <ol class="pts">
+        <li class="here"><span class="tag">YOU ARE HERE</span><h3>2026 · Early</h3><p>Hardly anyone runs a fully automated studio.</p></li>
+        <li class="mid"><h3>2027 · Crowded</h3><p>Everyone's posting AI reels.</p></li>
+        <li class="late"><h3>After that · Saturated</h3><p>Only the best systems get seen.</p></li>
+      </ol>
+      <span class="mono bet">Our bet, not a forecast</span>
+    </div>
+    <p class="punch p2 rv">The ones who start now get the reach. Everyone else competes with millions.</p>
+  </div>
+</section>
+
+<section aria-labelledby="h-waste">
+  <div class="wrap">
+    <p class="mono eye">The problem</p>
+    <h2 id="h-waste" class="rv">Most people are <em>wasting</em> the window.</h2>
+    <ul class="bad rv">
+      <li>Editing by hand for hours, so they post twice a week.</li>
+      <li>Posting AI reels that look like AI slop, and wondering why nobody watches.</li>
+      <li>Waiting until they "figure it out". By then the feed is full.</li>
+    </ul>
+    <p class="punch rv">So we built a system that does it right, every day, without you.</p>
+  </div>
+</section>
+
+<section class="paper cut" id="how" aria-labelledby="h-how">
+  <div class="wrap">
+    <p class="mono eye">The automated system</p>
+    <h2 id="h-how" class="rv">Set it up once. <em>It runs while you sleep.</em></h2>
+    <p class="lede rv">Autopilot is a daily scheduled run. It writes, voices, animates and renders the day's reels. It rescues a failed post, fills an empty slot with a spare, and has one off switch.</p>
+    <ol class="day rv">
+      <li><span class="t">5:00 AM</span><h3>Writes</h3><p>The day's reels get written.</p></li>
+      <li><span class="t">Then</span><h3>Checks</h3><p>Every fact and every hook.</p></li>
+      <li><span class="t">Then</span><h3>Renders</h3><p>Voice, animation and video, all by code.</p></li>
+      <li><span class="t">Then</span><h3>Auto-approves</h3><p>Only reels that pass every check.</p></li>
+      <li><span class="t">7:15 · 12:15 · 5:15 · 8:15</span><h3>Posts</h3><p>Through the official API, on schedule.</p></li>
+      <li><span class="t">Next morning</span><h3>Summary</h3><p>You get a short report of what went out.</p></li>
+    </ol>
+    <p class="sub2">What happens to each reel</p>
     <ol class="pipe rv">
       <li><span class="k">STEP 1</span><div class="ill" aria-hidden="true"><span>&gt; a phone setting<br>&nbsp; nobody changes<span class="caret"></span></span></div><h3>Idea</h3><p>One line is all the assistant needs to start.</p></li>
       <li><span class="k">STEP 2</span><div class="ill" aria-hidden="true"><svg class="gauge" viewBox="0 0 120 74"><path class="t" pathLength="100" d="M12 62 A48 48 0 0 1 108 62"/><path class="f" pathLength="100" d="M12 62 A48 48 0 0 1 108 62"/><text x="60" y="62" text-anchor="middle">81</text></svg></div><h3>Hook score</h3><p>Weak openings get rewritten before anything renders.</p></li>
@@ -261,72 +406,77 @@
   </div>
 </section>
 
-<section class="dots" id="reels" aria-labelledby="h-reels" style="padding-top:calc(var(--c) + 80px)">
+<section class="dots" id="proof" aria-labelledby="h-proof">
   <div class="wrap">
-    <p class="lab"><span class="n" aria-hidden="true">02</span><span>/ The reels</span></p>
-    <h2 id="h-reels" class="rv">Real reels, posted <span class="box">this week.</span></h2>
+    <p class="mono eye">Proof</p>
+    <h2 id="h-proof" class="rv">Bit runs on <span class="box">this exact system.</span></h2>
+    <p class="lede rv">Bit is a robot account. Every reel below was written, voiced, animated, rendered and posted by the system you'd build. Real reels, posted on autopilot.</p>
     <div class="reels rv">
       <a class="reel" href="https://www.instagram.com/reel/Dgiw6k3hYOR/" target="_blank" rel="noopener"><img src="/assets/bit/whatsapp-username-key.jpg" alt="Bit explains WhatsApp's new six-character key" loading="lazy" width="540" height="960"><span>WhatsApp is testing a six-character key</span></a>
       <a class="reel" href="https://www.instagram.com/reel/DgiOPAhhNX3/" target="_blank" rel="noopener" aria-label="Bit tells the story of the first dot com. Opens on Instagram."><video src="/assets/bit/reel-dotcom.mp4" poster="/assets/bit/first-dot-com.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video><span>The first dot com is older than you think</span></a>
       <a class="reel" href="https://www.instagram.com/reel/DgjFJWyxvLR/" target="_blank" rel="noopener"><img src="/assets/bit/doordash-ai-breach.jpg" alt="Bit in a hardhat explains the DoorDash data breach" loading="lazy" width="540" height="960"><span>What DoorDash says AI tools reached</span></a>
       <a class="reel" href="https://www.instagram.com/reel/DgiEhZQOhua/" target="_blank" rel="noopener"><img src="/assets/bit/used-ps5-preorder.jpg" alt="Bit explains Sony's used PS5 pre-orders" loading="lazy" width="540" height="960"><span>Sony now takes pre-orders on used PS5s</span></a>
     </div>
-    <p class="more"><span>New ones daily at 7:15 a.m., 12:15, 5:15 and 8:15 p.m. ET.</span><a href="https://www.instagram.com/candor.legal/" target="_blank" rel="noopener">Follow Bit on Instagram &rarr;</a></p>
-  </div>
-</section>
-
-<section id="numbers" aria-labelledby="h-nums" style="background:linear-gradient(180deg,#0C0C10,#08080A)">
-  <div class="wrap">
-    <p class="lab"><span class="n" aria-hidden="true">03</span><span>/ By the numbers</span></p>
-    <h2 id="h-nums" class="rv">Small numbers. <em>True</em> ones.</h2>
     <div class="nums rv">
       <div class="num"><b class="cnt" data-to="4">4</b><span class="mono">reels a day</span></div>
       <div class="num"><b class="cnt" data-to="45" data-s="s">45s</b><span class="mono">max per reel</span></div>
       <div class="num"><b class="cnt" data-to="0">0</b><span class="mono">cameras</span></div>
       <div class="num"><b class="cnt" data-to="0">0</b><span class="mono">editing apps</span></div>
-      <div class="num"><b class="cnt" data-to="9">9</b><span class="mono">build stages</span></div>
+      <div class="num"><b class="cnt" data-to="10">10</b><span class="mono">stages</span></div>
       <div class="num"><b class="cnt" data-to="1">1</b><span class="mono">prompt</span></div>
+    </div>
+    <p class="more"><span>New ones daily at 7:15 a.m., 12:15, 5:15 and 8:15 p.m. ET.</span><a href="https://www.instagram.com/candor.legal/" target="_blank" rel="noopener">Follow Bit on Instagram &rarr;</a></p>
+  </div>
+</section>
+
+<section class="paper cut" id="included" aria-labelledby="h-get">
+  <div class="wrap">
+    <p class="mono eye">What you get</p>
+    <h2 id="h-get" class="rv">One prompt. <em>Ten stages.</em> A whole studio.</h2>
+    <ol class="get rv">
+      <li>Your own character, built from your idea</li>
+      <li>An animated presenter look, drawn in code</li>
+      <li>Free, open-source voices on your PC, with natural pauses</li>
+      <li>Hook scoring on every reel</li>
+      <li>A checker that blocks weak reels before they render</li>
+      <li>Episode files and beat timing for every reel</li>
+      <li>A renderer that exports the finished video</li>
+      <li>A daily routine that writes the day's reels</li>
+      <li>Posting through the official API, on schedule</li>
+      <li class="auto"><span><b>Autopilot.</b> A daily scheduled run that writes, voices, animates and renders the day's reels. It auto-approves only reels that pass every check, rescues a failed post, fills an empty slot with a spare, sends a morning summary, and has one off switch.</span></li>
+    </ol>
+    <div class="cmp rv">
+      <div><span class="mono">Hiring an editor</span><b>Paid per video. You still write it.</b></div>
+      <div><span class="mono">Doing it yourself</span><b>Hours a day.</b></div>
+      <div class="win"><span class="mono">The Bit Studio prompt</span><b>$29 once. Runs daily on its own.</b></div>
     </div>
   </div>
 </section>
 
-<section class="paper cut" id="works" aria-labelledby="h-works">
+<section class="dots" id="buy" aria-labelledby="h-buy">
   <div class="wrap">
-    <p class="lab"><span class="n" aria-hidden="true">04</span><span>/ Works with any AI coding assistant</span></p>
-    <h2 id="h-works" class="rv">Paste it into the <em>assistant</em> you already use.</h2>
-    <ul class="chips rv">
-      <li>Claude Code</li><li>Cursor</li><li>Codex</li><li>Windsurf</li><li>Gemini CLI</li><li>any assistant that can run commands</li>
-    </ul>
-    <p class="honest rv">One honest limit: a chat-only window that can't run commands won't work. The assistant has to build and run code.</p>
-  </div>
-</section>
-
-<section class="dots" id="get" aria-labelledby="h-get" style="padding-top:calc(var(--c) + 80px)">
-  <div class="wrap">
-    <p class="lab"><span class="n" aria-hidden="true">05</span><span>/ The prompt</span></p>
-    <h2 id="h-get" class="rv">The whole studio, in <em>one prompt.</em></h2>
+    <p class="mono eye">The offer</p>
+    <h2 id="h-buy" class="rv">Start your studio <em>today.</em></h2>
     <div class="offer rv">
       <div>
-        <ul>
-          <li>An animated presenter look, drawn in code</li>
-          <li>Free, open-source voices that run on your PC, with natural pauses</li>
-          <li>Hook scoring, beat timing and a checker that blocks weak reels</li>
-          <li>Episode files, a renderer and a posting schedule</li>
-          <li>Nine guided stages, each stopping so you can check</li>
-          <li>The rules learned the hard way</li>
-        </ul>
+        <div class="price"><b>$29</b><span><s>$49</s> <small>later</small></span></div>
+        <p class="fine" style="margin-top:0">Launch price. Goes to $49 later. One-time payment, no subscription.</p>
+        <a class="btn buy" href="https://buy.stripe.com/fZu9AT5LY4xD9kVeqV3wQ0c" target="_blank" rel="noopener">Get the prompt · $29</a>
+        <div class="guar">
+          <svg viewBox="0 0 40 40" fill="none" stroke="#7CF7C9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 3l14 5v10c0 9-6 16-14 19C12 34 6 27 6 18V8z"/><path d="M13 20l5 5 9-10"/></svg>
+          <span>7-day money-back guarantee<small>Ask within 7 days and you get your money back.</small></span>
+        </div>
       </div>
       <div>
         <div class="term" aria-label="Example: you ask for a reel and it renders">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="bar2" aria-hidden="true"><i></i><i></i><i></i></div>
           <span class="tl u">&gt; make a reel about the phone setting nobody changes</span>
           <span class="tl o">✓ hook scored 81 · 8 scenes · 28 s</span>
           <span class="tl o">✓ voice · captions · render</span>
           <span class="tl u">&gt; reel.mp4 ready</span>
         </div>
-        <div class="price"><b>$29</b><small>one-time · 7-day money-back guarantee</small></div>
-        <a class="btn buy" id="buy" href="https://buy.stripe.com/fZu9AT5LY4xD9kVeqV3wQ0c" target="_blank" rel="noopener">Get the prompt</a>
-        <p class="fine">Pay through Stripe and the prompt is emailed within 24 hours. You need an AI coding assistant that can run commands, plus Node and Python. Bit himself, our music and accounts aren't included: you build your own character. Bit is new, so this is the system, not a promise of followers.</p>
+        <p class="fine">Pay through Stripe and the prompt is emailed within 24 hours. You need an AI coding assistant that can run commands, plus Node and Python.</p>
+        <p class="fine">Bit himself, our music and accounts aren't included: you build your own character. Results depend on your topics and consistency. No one can promise views.</p>
       </div>
     </div>
   </div>
@@ -335,34 +485,45 @@
 <section class="paper cut" id="builder" aria-labelledby="h-me">
   <div class="wrap story">
     <div>
-      <p class="lab"><span class="n" aria-hidden="true">06</span><span>/ Built by one person and a lot of AI</span></p>
+      <p class="mono eye">The builder</p>
       <h2 id="h-me" class="rv">Built by one person and a lot of <em>AI.</em></h2>
-      <ul class="built rv" aria-label="What was built">
-        <li>Presenter engine</li><li>Voices</li><li>Checker</li><li>Approval dashboard</li><li>Rescue bot</li>
-      </ul>
     </div>
     <div class="txt rv">
-      <p>I didn't write Bit's studio line by line. I directed AI to build it, one piece at a time: the presenter engine that draws him, the voices that run on my own computer, and a checker that blocks a weak reel before it renders.</p>
-      <p>Then came the parts that keep it running. A dashboard approves each reel and posts it on schedule. A bot rescues a failed post and fills an empty slot, so the day doesn't depend on me being at my desk.</p>
-      <p>I'm not selling a theory. This is the system that runs Bit every day, and the prompt is how you build one like it.</p>
+      <p>I didn't write Bit's studio line by line. I directed AI to build the whole thing, one piece at a time: the presenter that draws him, the voices that run on my own computer, a checker that blocks a weak reel, and the autopilot that posts four reels a day.</p>
+      <p>This isn't a theory. It's the system that runs Bit every day, and the prompt is how you build one like it.</p>
       <span class="sign">Jesse</span>
     </div>
   </div>
 </section>
 
-<section id="faq" aria-labelledby="h-faq" style="padding-top:calc(var(--c) + 80px)">
+<section id="faq" aria-labelledby="h-faq">
   <div class="wrap faq">
     <div>
-      <p class="lab"><span class="n" aria-hidden="true">07</span><span>/ FAQ</span></p>
+      <p class="mono eye">FAQ</p>
       <h2 id="h-faq" class="rv">Quick <em>answers.</em></h2>
     </div>
     <div class="rv">
       <details><summary>Which AI assistants does it work with?</summary><p>Claude Code, Cursor, Codex, Windsurf, Gemini CLI, or any assistant that can run commands on your computer. A chat-only window won't work.</p></details>
-      <details><summary>Do I need to know how to code?</summary><p>No. The assistant writes and runs the code. You paste the prompt, answer its questions and check each of the nine stages before it moves on.</p></details>
-      <details><summary>What do I need on my computer?</summary><p>An AI coding assistant that can run commands, plus Node and Python. The voices are free and open source, and they run on your PC.</p></details>
-      <details><summary>How do I get it after paying?</summary><p>You pay through Stripe, and the prompt is emailed to you within 24 hours.</p></details>
-      <details><summary>Can I get a refund?</summary><p>Yes. Ask within 7 days and you get your money back.</p></details>
+      <details><summary>Do I need to know how to code?</summary><p>No. The assistant writes and runs the code. You paste the prompt, answer its questions and check each stage before it moves on.</p></details>
+      <details><summary>Is it really hands-off?</summary><p>Yes, once it's set up. Autopilot only posts reels that pass every check, it rescues a failed post and fills an empty slot with a spare, and you can switch it off whenever you want.</p></details>
+      <details><summary>Will I go viral?</summary><p>Nobody can promise that, and we won't. You get a system that posts strong reels every day. What most often decides growth is showing up daily with good hooks, and that's the part this automates.</p></details>
+      <details><summary>What do I need?</summary><p>An AI coding assistant that can run commands, plus Node and Python. The voices are free and open source, and they run on your PC. Bit, our music and accounts aren't included: you build your own character.</p></details>
+      <details><summary>How do I get it?</summary><p>You pay through Stripe, and the prompt is emailed to you within 24 hours of purchase.</p></details>
+      <details><summary>What if it's not for me?</summary><p>Ask within 7 days and you get your money back.</p></details>
     </div>
+  </div>
+</section>
+
+<section class="final cutb" aria-labelledby="h-final" style="margin-top:0">
+  <div class="wrap">
+    <p class="mono eye">The window is open</p>
+    <h2 id="h-final">Start now. <em>Not in 2027.</em></h2>
+    <p class="lede">One prompt. Ten stages. A studio that posts while you sleep.</p>
+    <ul class="mini" aria-label="Where the window is">
+      <li class="here">2026 · Early · you are here</li><li>2027 · Crowded</li><li>After · Saturated</li>
+    </ul>
+    <a class="btn dark big" href="https://buy.stripe.com/fZu9AT5LY4xD9kVeqV3wQ0c" target="_blank" rel="noopener">Get the prompt · $29</a>
+    <p class="small">Launch price. Goes to $49 later. 7-day money-back guarantee.</p>
   </div>
 </section>
 </main>
