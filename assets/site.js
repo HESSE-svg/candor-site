@@ -412,7 +412,9 @@
         var fail = function (msg) {
           go.disabled = false
           go.firstChild.textContent = 'Send message '
-          err.innerHTML = esc(msg || 'Your message could not be sent just now.') + (/jesse@candor\.legal/.test(msg || '') ? '' : ' You can also write to <a href="mailto:jesse@candor.legal">jesse@candor.legal</a>.')
+          // The app's error text still names the old address; show the public one.
+          msg = String(msg || '').replace(/jesse@candor\.legal/g, 'hello@candor.legal')
+          err.innerHTML = esc(msg ||'Your message could not be sent just now.') + (/(jesse|hello)@candor\.legal/.test(msg || '') ? '' : ' You can also write to <a href="mailto:hello@candor.legal">hello@candor.legal</a>.')
         }
         // text/plain keeps this a simple request (no preflight).
         fetch(CONTACT_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(body) })
