@@ -1,7 +1,21 @@
 {
-  "builtAt": "2026-12-10T23:03:56.538Z",
+  "builtAt": "2026-12-11T15:21:47.590Z",
   "count": 10,
   "items": [
+    {
+      "title": "AI to Cut Associate Hiring, Netdocuments Taxonomy Webinar +",
+      "link": "https://www.artificiallawyer.com/2026/12/11/ai-to-cut-associate-hiring-netdocuments-taxonomy-webinar/",
+      "desc": "We start this week’s Wrap with data from Citi and Hildebrandt that says the majority of large law firm leaders expect to have fewer first",
+      "date": "Fri, 11 Dec 2026 08:48:17 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-08.17.00.png",
+      "source": "Artificial Lawyer",
+      "ts": 1796978897000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Today",
+      "strong": true,
+      "promo": true
+    },
     {
       "title": "AI Summit Day 1 Morning: Humans 2, AI 0",
       "link": "https://abovethelaw.com/2026/12/ai-summit-day-1-morning-humans-2-ai-0/",
@@ -54,7 +68,7 @@
       "ts": 1796913014000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": true
     },
@@ -68,7 +82,7 @@
       "ts": 1796911727000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -82,7 +96,7 @@
       "ts": 1796906057000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -96,7 +110,7 @@
       "ts": 1796893653000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -110,7 +124,7 @@
       "ts": 1796888444000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -124,20 +138,6 @@
       "ts": 1796837470000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Yesterday",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Jason Boehmig on Building AGI for Law at OpenAI",
-      "link": "https://www.lawnext.com/2026/12/jason-boehmig-on-building-agi-for-law-at-openai.html",
-      "desc": "Last June, Jason Boehmig took on a new job, joining OpenAI as the general manager leading the company's push into the legal industry. His LinkedIn tagline puts it more bluntly. It says he's…",
-      "date": "Wed, 09 Dec 2026 17:09:04 +0000",
-      "img": "https://www.lawnext.com/wp-content/uploads/2026/12/Jason-Boehmig-on-Building-AGI-for-Law.png",
-      "source": "LawNext",
-      "ts": 1796836144000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
       "when": "Yesterday",
       "strong": true,
       "promo": false
