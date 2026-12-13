@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-12T09:44:37.336Z",
+  "builtAt": "2026-12-13T04:38:58.334Z",
   "count": 10,
   "items": [
     {
@@ -12,7 +12,7 @@
       "ts": 1797032040000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -26,7 +26,7 @@
       "ts": 1797028500000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -40,7 +40,7 @@
       "ts": 1797024840000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -54,9 +54,23 @@
       "ts": 1797006852000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
+    },
+    {
+      "title": "AI to Cut Associate Hiring, Netdocuments Taxonomy Webinar +",
+      "link": "https://www.artificiallawyer.com/2026/12/11/ai-to-cut-associate-hiring-netdocuments-taxonomy-webinar/",
+      "desc": "We start this week’s Wrap with data from Citi and Hildebrandt that says the majority of large law firm leaders expect to have fewer first",
+      "date": "Fri, 11 Dec 2026 08:48:17 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-08.17.00.png",
+      "source": "Artificial Lawyer",
+      "ts": 1796978897000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Yesterday",
+      "strong": true,
+      "promo": true
     },
     {
       "title": "AI-native law firm Sprintlaw secures regulatory approval in Arizona",
@@ -68,7 +82,7 @@
       "ts": 1796932841000,
       "topic": "rules",
       "topicLabel": "Rules & ethics",
-      "when": "Yesterday",
+      "when": "2 days ago",
       "strong": true,
       "promo": false
     },
@@ -82,7 +96,7 @@
       "ts": 1796913014000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Yesterday",
+      "when": "2 days ago",
       "strong": true,
       "promo": true
     },
@@ -96,18 +110,18 @@
       "ts": 1796911727000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Yesterday",
+      "when": "2 days ago",
       "strong": true,
       "promo": false
     },
     {
-      "title": "The question that matters more than which AI model you’re using",
-      "link": "https://blogs.thomsonreuters.com/legal-blog/what-to-ask-a-legal-ai-vendor-about-content/",
-      "desc": "Five questions in-house teams should ask any legal AI vendor about where its content comes from When legal departments The post The question that matters more than which AI model you’re using…",
-      "date": "Wed, 09 Dec 2026 17:31:10 +0000",
-      "img": "https://blogs.thomsonreuters.com/legal-blog/wp-content/uploads/sites/19/2026/03/231765_566235954-400x225.webp",
-      "source": "Thomson Reuters",
-      "ts": 1796837470000,
+      "title": "Proskauer Joins AI-Enabled Services Trend",
+      "link": "https://www.artificiallawyer.com/2026/12/10/proskauer-joins-ai-enabled-services-trend/",
+      "desc": "The list of law firms now developing AI-enabled special modules or productised service lines is growing rapidly, with Proskauer joining in with the launch of",
+      "date": "Thu, 10 Dec 2026 09:07:33 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-08.48.58.png",
+      "source": "Artificial Lawyer",
+      "ts": 1796893653000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
       "when": "2 days ago",
@@ -115,32 +129,18 @@
       "promo": false
     },
     {
-      "title": "Jason Boehmig on Building AGI for Law at OpenAI",
-      "link": "https://www.lawnext.com/2026/12/jason-boehmig-on-building-agi-for-law-at-openai.html",
-      "desc": "Last June, Jason Boehmig took on a new job, joining OpenAI as the general manager leading the company's push into the legal industry. His LinkedIn tagline puts it more bluntly. It says he's…",
-      "date": "Wed, 09 Dec 2026 17:09:04 +0000",
-      "img": "https://www.lawnext.com/wp-content/uploads/2026/12/Jason-Boehmig-on-Building-AGI-for-Law.png",
-      "source": "LawNext",
-      "ts": 1796836144000,
+      "title": "Full-Stack AI: What It Takes to Complete Legal Work",
+      "link": "https://www.artificiallawyer.com/2026/12/10/full-stack-ai-what-it-takes-to-complete-legal-work/",
+      "desc": "By Niko Grupen and Julio Pereyra, Harvey. Building AI for complex legal work requires teams to test what an agent produces and use the results",
+      "date": "Thu, 10 Dec 2026 07:40:44 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-07.22.14.png",
+      "source": "Artificial Lawyer",
+      "ts": 1796888444000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
       "when": "2 days ago",
       "strong": true,
       "promo": false
-    },
-    {
-      "title": "Fiduciary-Grade AI™ in practice: What Forrester’s case study found inside CoCounsel Legal",
-      "link": "https://blogs.thomsonreuters.com/legal-blog/can-you-trust-legal-ai-forrester/",
-      "desc": "Courts keep ruling on filings that cite authority no court ever issued. A public database of AI hallucination cases The post Fiduciary-Grade AI™ in practice: What Forrester’s case study found…",
-      "date": "Wed, 09 Dec 2026 16:50:53 +0000",
-      "img": "https://blogs.thomsonreuters.com/legal-blog/wp-content/uploads/sites/19/2026/12/AdobeStock_942316954-400x225.webp",
-      "source": "Thomson Reuters",
-      "ts": 1796835053000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
-      "when": "2 days ago",
-      "strong": true,
-      "promo": true
     }
   ]
 }
