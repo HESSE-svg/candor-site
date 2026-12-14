@@ -1,7 +1,21 @@
 {
-  "builtAt": "2026-12-14T12:35:45.105Z",
+  "builtAt": "2026-12-14T18:29:11.529Z",
   "count": 10,
   "items": [
+    {
+      "title": "TalkingTech 26/27: AI could radically change law firms' relationships with tech vendors",
+      "link": "https://legaltechnology.com/talkingtech-26-27-ai-could-radically-change-law-firms-relationships-with-tech-vendors/",
+      "desc": "As artificial intelligence makes it faster and potentially cheaper for law firms to develop their own software, traditional legal technology vendors could face growing scrutiny over their…",
+      "date": "Mon, 14 Dec 2026 14:38:13 +0000",
+      "img": "https://legaltechnology.com/wp-content/uploads/2026/12/267-Natalie.png",
+      "source": "Legal IT Insider",
+      "ts": 1797259093000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "Absorb the Knowledge! , The Borg Understand Legal AI",
       "link": "https://www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai/",
@@ -82,7 +96,7 @@
       "ts": 1797006852000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "2 days ago",
+      "when": "3 days ago",
       "strong": true,
       "promo": false
     },
@@ -115,20 +129,6 @@
       "promo": false
     },
     {
-      "title": "LITI 2026 PMS report: AI agents, billing wars and fundamental change",
-      "link": "https://legaltechnology.com/liti-2026-pms-report-ai-agents-billing-wars-and-fundamental-change/",
-      "desc": "Sign up to download Legal IT Insider's 2026 Practice Management Software Report HERE. When Legal IT Insider published its inaugural Practice Management Software Report in 2024, we predicted that…",
-      "date": "Thu, 10 Dec 2026 14:30:14 +0000",
-      "img": "https://legaltechnology.com/wp-content/uploads/2026/12/Orange-Rag-Is-Here-2.png",
-      "source": "Legal IT Insider",
-      "ts": 1796913014000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "3 days ago",
-      "strong": true,
-      "promo": true
-    },
-    {
       "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot",
       "link": "https://www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
       "desc": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically…",
@@ -138,7 +138,7 @@
       "ts": 1796911727000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "3 days ago",
+      "when": "4 days ago",
       "strong": true,
       "promo": false
     }
