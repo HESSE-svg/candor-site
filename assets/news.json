@@ -1,7 +1,35 @@
 {
-  "builtAt": "2026-12-14T06:52:12.117Z",
+  "builtAt": "2026-12-14T12:35:45.105Z",
   "count": 10,
   "items": [
+    {
+      "title": "Absorb the Knowledge! , The Borg Understand Legal AI",
+      "link": "https://www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai/",
+      "desc": "When I joined the world of strategy consulting in 2008, the primary merger goal of law firms was to boost their geographical footprint. Today, there",
+      "date": "Mon, 14 Dec 2026 09:23:56 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-08.52.22.png",
+      "source": "Artificial Lawyer",
+      "ts": 1797240236000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
+    {
+      "title": "AI Won’t Transform Legal Services Unless Clients Take the Lead",
+      "link": "https://www.artificiallawyer.com/2026/12/14/ai-wont-transform-legal-services-unless-clients-take-the-lead/",
+      "desc": "By Simon Black. The legal profession needs less AI hype and more tangible benefits for clients. The real opportunity is not simply to make",
+      "date": "Mon, 14 Dec 2026 07:46:10 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-07.33.00-1.png",
+      "source": "Artificial Lawyer",
+      "ts": 1797234370000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "The AI Acceleration Problem And Law Firm Management: Herding Cats",
       "link": "https://abovethelaw.com/2026/12/the-ai-acceleration-problem-and-law-firm-management-herding-cats/",
@@ -68,7 +96,7 @@
       "ts": 1796978897000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "2 days ago",
+      "when": "3 days ago",
       "strong": true,
       "promo": true
     },
@@ -110,34 +138,6 @@
       "ts": 1796911727000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "3 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Proskauer Joins AI-Enabled Services Trend",
-      "link": "https://www.artificiallawyer.com/2026/12/10/proskauer-joins-ai-enabled-services-trend/",
-      "desc": "The list of law firms now developing AI-enabled special modules or productised service lines is growing rapidly, with Proskauer joining in with the launch of",
-      "date": "Thu, 10 Dec 2026 09:07:33 +0000",
-      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-08.48.58.png",
-      "source": "Artificial Lawyer",
-      "ts": 1796893653000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "3 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Full-Stack AI: What It Takes to Complete Legal Work",
-      "link": "https://www.artificiallawyer.com/2026/12/10/full-stack-ai-what-it-takes-to-complete-legal-work/",
-      "desc": "By Niko Grupen and Julio Pereyra, Harvey. Building AI for complex legal work requires teams to test what an agent produces and use the results",
-      "date": "Thu, 10 Dec 2026 07:40:44 +0000",
-      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-07.22.14.png",
-      "source": "Artificial Lawyer",
-      "ts": 1796888444000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
       "when": "3 days ago",
       "strong": true,
       "promo": false
