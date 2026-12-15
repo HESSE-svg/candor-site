@@ -1,7 +1,35 @@
 {
-  "builtAt": "2026-12-15T12:34:46.410Z",
+  "builtAt": "2026-12-15T18:31:34.425Z",
   "count": 10,
   "items": [
+    {
+      "title": "Fiduciary-Grade AI™: What the bench needs right when it needs it",
+      "link": "https://blogs.thomsonreuters.com/legal-blog/fiduciary-grade-ai-what-the-bench-needs-right-when-it-needs-it/",
+      "desc": "If you work in a judge’s office, you might feel like AI is now standard in just about everyone’s day-to-day The post Fiduciary-Grade AI™: What the bench needs right when it needs it appeared first…",
+      "date": "Tue, 15 Dec 2026 15:54:16 +0000",
+      "img": "https://blogs.thomsonreuters.com/legal-blog/wp-content/uploads/sites/19/2023/02/AdobeStock_217802647-scaled-jpeg-400x225.webp",
+      "source": "Thomson Reuters",
+      "ts": 1797350056000,
+      "topic": "courts",
+      "topicLabel": "Courts & sanctions",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
+    {
+      "title": "26/7 Reflections Predictions with Ilona Logvinova, chief AI officer at Herbert Smith Freehills Kramer",
+      "link": "https://legaltechnology.com/26-7-reflections-predictions-with-ilona-logvinova-chief-ai-officer-at-herbert-smith-freehills-kramer/",
+      "desc": "At Herbert Smith Freehills Kramer, chief AI officer Ilona Logvinova says that 2026 has been a year of building momentum, talent and AI capabilities. Highlights include hiring six legal engineers…",
+      "date": "Tue, 15 Dec 2026 14:20:38 +0000",
+      "img": "https://legaltechnology.com/wp-content/uploads/2026/12/267-Ilona-1.png",
+      "source": "Legal IT Insider",
+      "ts": 1797344438000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "TalkingTech 26/27: AI could radically change law firms' relationships with tech vendors",
       "link": "https://legaltechnology.com/talkingtech-26-27-ai-could-radically-change-law-firms-relationships-with-tech-vendors/",
@@ -12,7 +40,7 @@
       "ts": 1797259093000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -73,20 +101,6 @@
       "promo": false
     },
     {
-      "title": "AI May Save Time, But What Does That Mean For A Law Firm And Its Clients?",
-      "link": "https://abovethelaw.com/2026/12/ai-may-save-time-but-what-does-that-mean-for-a-law-firm-and-its-clients/",
-      "desc": "The challenge is how firms will show clients the true value of that efficiency. The post AI May Save Time, But What Does That Mean For A Law Firm And Its Clients? appeared first on Above the Law .",
-      "date": "Fri, 11 Dec 2026 21:34:00 +0000",
-      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2024/02/artificial-intelligence-4389372_1280.jpg",
-      "source": "Above the Law",
-      "ts": 1797024840000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "3 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
       "title": "Startup Corner: Rainmate , Your AI growth officer for partners",
       "link": "https://legaltechnology.com/startup-corner-rainmate-your-ai-growth-officer-for-partners/",
       "desc": "Founded in 2026 by former MA lawyer Aryika Dadhwal, Rainmate uses AI to identify early signals of potential legal work, helping law firm partners approach prospective clients before a mandate []…",
@@ -96,7 +110,7 @@
       "ts": 1797006852000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "3 days ago",
+      "when": "4 days ago",
       "strong": true,
       "promo": false
     },
@@ -115,20 +129,6 @@
       "promo": true
     },
     {
-      "title": "AI-native law firm Sprintlaw secures regulatory approval in Arizona",
-      "link": "https://legaltechnology.com/ai-native-law-firm-sprintlaw-secures-regulatory-approval-in-arizona/",
-      "desc": "The Arizona Supreme Court has approved Sprintlaw US LLC under its Alternative Business Structure (ABS) programme, which allows businesses outside traditional lawyer-only ownership structures to…",
-      "date": "Thu, 10 Dec 2026 20:00:41 +0000",
-      "img": "https://legaltechnology.com/wp-content/uploads/2026/12/Trumper-32.png",
-      "source": "Legal IT Insider",
-      "ts": 1796932841000,
-      "topic": "rules",
-      "topicLabel": "Rules & ethics",
-      "when": "4 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
       "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot",
       "link": "https://www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
       "desc": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically…",
@@ -138,7 +138,7 @@
       "ts": 1796911727000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "4 days ago",
+      "when": "5 days ago",
       "strong": true,
       "promo": false
     }
