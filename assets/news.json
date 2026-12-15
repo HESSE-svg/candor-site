@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-15T06:40:25.511Z",
+  "builtAt": "2026-12-15T12:34:46.410Z",
   "count": 10,
   "items": [
     {
@@ -26,7 +26,7 @@
       "ts": 1797240236000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -40,7 +40,7 @@
       "ts": 1797234370000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -110,7 +110,7 @@
       "ts": 1796978897000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "3 days ago",
+      "when": "4 days ago",
       "strong": true,
       "promo": true
     },
