@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T00:41:12.918Z",
+  "builtAt": "2026-12-16T06:30:12.257Z",
   "count": 10,
   "items": [
     {
@@ -87,6 +87,34 @@
       "promo": false
     },
     {
+      "title": "Absorb the Knowledge! , The Borg Understand Legal AI",
+      "link": "https://www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai/",
+      "desc": "When I joined the world of strategy consulting in 2008, the primary merger goal of law firms was to boost their geographical footprint. Today, there",
+      "date": "Mon, 14 Dec 2026 09:23:56 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-08.52.22.png",
+      "source": "Artificial Lawyer",
+      "ts": 1797240236000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Yesterday",
+      "strong": true,
+      "promo": false
+    },
+    {
+      "title": "AI Won’t Transform Legal Services Unless Clients Take the Lead",
+      "link": "https://www.artificiallawyer.com/2026/12/14/ai-wont-transform-legal-services-unless-clients-take-the-lead/",
+      "desc": "By Simon Black. The legal profession needs less AI hype and more tangible benefits for clients. The real opportunity is not simply to make",
+      "date": "Mon, 14 Dec 2026 07:46:10 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-07.33.00-1.png",
+      "source": "Artificial Lawyer",
+      "ts": 1797234370000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Yesterday",
+      "strong": true,
+      "promo": false
+    },
+    {
       "title": "Startup Corner: Rainmate , Your AI growth officer for partners",
       "link": "https://legaltechnology.com/startup-corner-rainmate-your-ai-growth-officer-for-partners/",
       "desc": "Founded in 2026 by former MA lawyer Aryika Dadhwal, Rainmate uses AI to identify early signals of potential legal work, helping law firm partners approach prospective clients before a mandate []…",
@@ -101,46 +129,18 @@
       "promo": false
     },
     {
-      "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot",
-      "link": "https://www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
-      "desc": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically…",
-      "date": "Thu, 10 Dec 2026 14:08:47 +0000",
-      "img": "https://www.lawnext.com/wp-content/uploads/2026/12/Infohive-MCP-In-Action.png",
-      "source": "LawNext",
-      "ts": 1796911727000,
+      "title": "AI to Cut Associate Hiring, Netdocuments Taxonomy Webinar +",
+      "link": "https://www.artificiallawyer.com/2026/12/11/ai-to-cut-associate-hiring-netdocuments-taxonomy-webinar/",
+      "desc": "We start this week’s Wrap with data from Citi and Hildebrandt that says the majority of large law firm leaders expect to have fewer first",
+      "date": "Fri, 11 Dec 2026 08:48:17 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-08.17.00.png",
+      "source": "Artificial Lawyer",
+      "ts": 1796978897000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "5 days ago",
+      "when": "4 days ago",
       "strong": true,
-      "promo": false
-    },
-    {
-      "title": "The question that matters more than which AI model you’re using",
-      "link": "https://blogs.thomsonreuters.com/legal-blog/what-to-ask-a-legal-ai-vendor-about-content/",
-      "desc": "Five questions in-house teams should ask any legal AI vendor about where its content comes from When legal departments The post The question that matters more than which AI model you’re using…",
-      "date": "Wed, 09 Dec 2026 17:31:10 +0000",
-      "img": "https://blogs.thomsonreuters.com/legal-blog/wp-content/uploads/sites/19/2026/03/231765_566235954-400x225.webp",
-      "source": "Thomson Reuters",
-      "ts": 1796837470000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "6 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Jason Boehmig on Building AGI for Law at OpenAI",
-      "link": "https://www.lawnext.com/2026/12/jason-boehmig-on-building-agi-for-law-at-openai.html",
-      "desc": "Last June, Jason Boehmig took on a new job, joining OpenAI as the general manager leading the company's push into the legal industry. His LinkedIn tagline puts it more bluntly. It says he's…",
-      "date": "Wed, 09 Dec 2026 17:09:04 +0000",
-      "img": "https://www.lawnext.com/wp-content/uploads/2026/12/Jason-Boehmig-on-Building-AGI-for-Law.png",
-      "source": "LawNext",
-      "ts": 1796836144000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
-      "when": "6 days ago",
-      "strong": true,
-      "promo": false
+      "promo": true
     }
   ]
 }
