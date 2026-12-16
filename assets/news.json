@@ -1,7 +1,21 @@
 {
-  "builtAt": "2026-12-16T12:26:33.177Z",
+  "builtAt": "2026-12-16T18:23:12.536Z",
   "count": 10,
   "items": [
+    {
+      "title": "Legal Researchers Using Claude Can Now Access The Library at LexBlog for Legal Commentary and Analysis",
+      "link": "https://www.lawnext.com/2026/12/legal-researchers-using-claude-can-now-access-the-library-at-lexblog-for-legal-commentary-and-analysis.html",
+      "desc": "You may know LexBlog as a longstanding publishing platform for legal blogs. But what you may not know is that it has also launched an ambitious project to preserve legal commentary, client alerts…",
+      "date": "Wed, 16 Dec 2026 14:25:24 +0000",
+      "img": "https://www.lawnext.com/wp-content/uploads/2026/12/LibraryAtLexBlog-Featured.jpg",
+      "source": "LawNext",
+      "ts": 1797431124000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "Buying Legal AI Starts Before the Demo",
       "link": "https://www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo/",
@@ -82,7 +96,7 @@
       "ts": 1797350056000,
       "topic": "courts",
       "topicLabel": "Courts & sanctions",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -96,7 +110,7 @@
       "ts": 1797344438000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -110,7 +124,7 @@
       "ts": 1797259093000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Yesterday",
+      "when": "2 days ago",
       "strong": true,
       "promo": false
     },
@@ -125,20 +139,6 @@
       "topic": "firms",
       "topicLabel": "Firms & practice",
       "when": "2 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Startup Corner: Rainmate , Your AI growth officer for partners",
-      "link": "https://legaltechnology.com/startup-corner-rainmate-your-ai-growth-officer-for-partners/",
-      "desc": "Founded in 2026 by former MA lawyer Aryika Dadhwal, Rainmate uses AI to identify early signals of potential legal work, helping law firm partners approach prospective clients before a mandate []…",
-      "date": "Fri, 11 Dec 2026 16:34:12 +0000",
-      "img": "https://legaltechnology.com/wp-content/uploads/2026/12/StartUp-Corner-6.png",
-      "source": "Legal IT Insider",
-      "ts": 1797006852000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "4 days ago",
       "strong": true,
       "promo": false
     }
