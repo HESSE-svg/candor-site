@@ -1,7 +1,35 @@
 {
-  "builtAt": "2026-12-16T06:30:12.257Z",
+  "builtAt": "2026-12-16T12:26:33.177Z",
   "count": 10,
   "items": [
+    {
+      "title": "Buying Legal AI Starts Before the Demo",
+      "link": "https://www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo/",
+      "desc": "By Suzanna O'Donohue, LexisNexis. A demo shows what a tool can do. Your baseline tells you whether it matters to your business. I really appreciated",
+      "date": "Wed, 16 Dec 2026 11:03:29 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-10.47.24.png",
+      "source": "Artificial Lawyer",
+      "ts": 1797419009000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
+    {
+      "title": "AL Interview: Jason Boehmig – OpenAI + Astra for Law",
+      "link": "https://www.artificiallawyer.com/2026/12/16/al-interview-jason-boehmig-openai-astra-for-law/",
+      "desc": "In this in-depth Artificial Lawyer interview with Jason Boehmig, who is heading OpenAI’s Astra for Law, we explore many important questions, such as: is OpenAI",
+      "date": "Wed, 16 Dec 2026 09:12:42 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-08.53.43.png",
+      "source": "Artificial Lawyer",
+      "ts": 1797412362000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "AI Summit New York: Taming The Beast",
       "link": "https://abovethelaw.com/2026/12/ai-summit-new-york-taming-the-beast/",
@@ -96,21 +124,7 @@
       "ts": 1797240236000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Yesterday",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "AI Won’t Transform Legal Services Unless Clients Take the Lead",
-      "link": "https://www.artificiallawyer.com/2026/12/14/ai-wont-transform-legal-services-unless-clients-take-the-lead/",
-      "desc": "By Simon Black. The legal profession needs less AI hype and more tangible benefits for clients. The real opportunity is not simply to make",
-      "date": "Mon, 14 Dec 2026 07:46:10 +0000",
-      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-07.33.00-1.png",
-      "source": "Artificial Lawyer",
-      "ts": 1797234370000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "Yesterday",
+      "when": "2 days ago",
       "strong": true,
       "promo": false
     },
@@ -127,20 +141,6 @@
       "when": "4 days ago",
       "strong": true,
       "promo": false
-    },
-    {
-      "title": "AI to Cut Associate Hiring, Netdocuments Taxonomy Webinar +",
-      "link": "https://www.artificiallawyer.com/2026/12/11/ai-to-cut-associate-hiring-netdocuments-taxonomy-webinar/",
-      "desc": "We start this week’s Wrap with data from Citi and Hildebrandt that says the majority of large law firm leaders expect to have fewer first",
-      "date": "Fri, 11 Dec 2026 08:48:17 +0000",
-      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-08.17.00.png",
-      "source": "Artificial Lawyer",
-      "ts": 1796978897000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "4 days ago",
-      "strong": true,
-      "promo": true
     }
   ]
 }
