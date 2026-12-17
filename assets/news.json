@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T18:23:12.536Z",
+  "builtAt": "2026-12-17T00:38:01.654Z",
   "count": 10,
   "items": [
     {
@@ -54,7 +54,7 @@
       "ts": 1797374700000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -68,7 +68,7 @@
       "ts": 1797372425000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -82,7 +82,7 @@
       "ts": 1797365700000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
