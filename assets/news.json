@@ -1,7 +1,21 @@
 {
-  "builtAt": "2026-12-18T12:26:53.381Z",
+  "builtAt": "2026-12-18T18:24:54.141Z",
   "count": 10,
   "items": [
+    {
+      "title": "The best AI tool is worthless if no one at your company uses it",
+      "link": "https://blogs.thomsonreuters.com/legal-blog/the-best-ai-tool-is-worthless-if-no-one-at-your-company-uses-it/",
+      "desc": "Legal tech has a long history of impressive demos that never made it into daily use. A tool can The post The best AI tool is worthless if no one at your company uses it appeared first on Thomson…",
+      "date": "Fri, 18 Dec 2026 16:12:28 +0000",
+      "img": "https://blogs.thomsonreuters.com/legal-blog/wp-content/uploads/sites/19/2025/09/AdobeStock_1618418121-400x225.webp",
+      "source": "Thomson Reuters",
+      "ts": 1797610348000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "An Illinois Judge Throws The AI Baby Out With The Bathwater",
       "link": "https://abovethelaw.com/2026/12/an-illinois-judge-throws-the-ai-baby-out-with-the-bathwater/",
@@ -26,7 +40,7 @@
       "ts": 1797527246000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -40,7 +54,7 @@
       "ts": 1797515575000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -68,7 +82,7 @@
       "ts": 1797431124000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Yesterday",
+      "when": "2 days ago",
       "strong": true,
       "promo": false
     },
@@ -124,21 +138,7 @@
       "ts": 1797350056000,
       "topic": "courts",
       "topicLabel": "Courts & sanctions",
-      "when": "2 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot",
-      "link": "https://www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
-      "desc": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically…",
-      "date": "Thu, 10 Dec 2026 14:08:47 +0000",
-      "img": "https://www.lawnext.com/wp-content/uploads/2026/12/Infohive-MCP-In-Action.png",
-      "source": "LawNext",
-      "ts": 1796911727000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "Dec 10, 2026",
+      "when": "3 days ago",
       "strong": true,
       "promo": false
     }
