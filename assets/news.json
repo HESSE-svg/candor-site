@@ -1,7 +1,21 @@
 {
-  "builtAt": "2026-12-17T18:23:21.957Z",
+  "builtAt": "2026-12-18T00:38:20.006Z",
   "count": 10,
   "items": [
+    {
+      "title": "An Illinois Judge Throws The AI Baby Out With The Bathwater",
+      "link": "https://abovethelaw.com/2026/12/an-illinois-judge-throws-the-ai-baby-out-with-the-bathwater/",
+      "desc": "Arguments should be evaluated on their merits, not on where they came from. The post An Illinois Judge Throws The AI Baby Out With The Bathwater appeared first on Above the Law .",
+      "date": "Thu, 17 Dec 2026 23:16:00 +0000",
+      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2019/07/Baby-Boy.jpg",
+      "source": "Above the Law",
+      "ts": 1797549360000,
+      "topic": "courts",
+      "topicLabel": "Courts & sanctions",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "Law Firm Presidio Legal Launches AI-Assisted Venture Financing Portal Built with Tech from August",
       "link": "https://www.lawnext.com/2026/12/law-firm-presidio-legal-launches-ai-assisted-venture-financing-portal-built-with-tech-from-august.html",
@@ -31,6 +45,20 @@
       "promo": false
     },
     {
+      "title": "AL Interview: Robert Mahari, Head of Claude for Legal",
+      "link": "https://www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal/",
+      "desc": "Anthropic made a major splash when it launched into the legal vertical. In this AL Interview, Robert Mahari, Head of Claude for Legal, and who",
+      "date": "Thu, 17 Dec 2026 08:01:35 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-07.41.08.png",
+      "source": "Artificial Lawyer",
+      "ts": 1797494495000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
+    {
       "title": "Legal Researchers Using Claude Can Now Access The Library at LexBlog for Legal Commentary and Analysis",
       "link": "https://www.lawnext.com/2026/12/legal-researchers-using-claude-can-now-access-the-library-at-lexblog-for-legal-commentary-and-analysis.html",
       "desc": "You may know LexBlog as a longstanding publishing platform for legal blogs. But what you may not know is that it has also launched an ambitious project to preserve legal commentary, client alerts…",
@@ -45,13 +73,27 @@
       "promo": false
     },
     {
-      "title": "AI Summit New York: Taming The Beast",
-      "link": "https://abovethelaw.com/2026/12/ai-summit-new-york-taming-the-beast/",
-      "desc": "What was to be taken away from the AI Summit? A growing concern about the human role and control of AI. The post AI Summit New York: Taming The Beast appeared first on Above the Law .",
-      "date": "Tue, 15 Dec 2026 22:45:00 +0000",
-      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2026/05/GettyImages-2223784896-1024x683.jpg",
-      "source": "Above the Law",
-      "ts": 1797374700000,
+      "title": "Buying Legal AI Starts Before the Demo",
+      "link": "https://www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo/",
+      "desc": "By Suzanna O'Donohue, LexisNexis. A demo shows what a tool can do. Your baseline tells you whether it matters to your business. I really appreciated",
+      "date": "Wed, 16 Dec 2026 11:03:29 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-10.47.24.png",
+      "source": "Artificial Lawyer",
+      "ts": 1797419009000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "Yesterday",
+      "strong": true,
+      "promo": false
+    },
+    {
+      "title": "AL Interview: Jason Boehmig – OpenAI + Astra for Law",
+      "link": "https://www.artificiallawyer.com/2026/12/16/al-interview-jason-boehmig-openai-astra-for-law/",
+      "desc": "In this in-depth Artificial Lawyer interview with Jason Boehmig, who is heading OpenAI’s Astra for Law, we explore many important questions, such as: is OpenAI",
+      "date": "Wed, 16 Dec 2026 09:12:42 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-08.53.43.png",
+      "source": "Artificial Lawyer",
+      "ts": 1797412362000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
       "when": "Yesterday",
@@ -68,21 +110,7 @@
       "ts": 1797372425000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Yesterday",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Biglaw Is Betting Big On AI. Are First-Year Associates About To Pay The Price?",
-      "link": "https://abovethelaw.com/2026/12/biglaw-is-betting-big-on-ai-are-first-year-associates-about-to-pay-the-price/",
-      "desc": "Biglaw’s associate classes could get leaner as firms pour millions into AI. The post Biglaw Is Betting Big On AI. Are First-Year Associates About To Pay The Price? appeared first on Above the Law .",
-      "date": "Tue, 15 Dec 2026 20:15:00 +0000",
-      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2015/12/shrinking-team-headcount-layoffs.jpg",
-      "source": "Above the Law",
-      "ts": 1797365700000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "Yesterday",
+      "when": "2 days ago",
       "strong": true,
       "promo": false
     },
@@ -111,34 +139,6 @@
       "topic": "business",
       "topicLabel": "Business of legal tech",
       "when": "2 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot",
-      "link": "https://www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
-      "desc": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically…",
-      "date": "Thu, 10 Dec 2026 14:08:47 +0000",
-      "img": "https://www.lawnext.com/wp-content/uploads/2026/12/Infohive-MCP-In-Action.png",
-      "source": "LawNext",
-      "ts": 1796911727000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "Dec 10, 2026",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "The question that matters more than which AI model you’re using",
-      "link": "https://blogs.thomsonreuters.com/legal-blog/what-to-ask-a-legal-ai-vendor-about-content/",
-      "desc": "Five questions in-house teams should ask any legal AI vendor about where its content comes from When legal departments The post The question that matters more than which AI model you’re using…",
-      "date": "Wed, 09 Dec 2026 17:31:10 +0000",
-      "img": "https://blogs.thomsonreuters.com/legal-blog/wp-content/uploads/sites/19/2026/03/231765_566235954-400x225.webp",
-      "source": "Thomson Reuters",
-      "ts": 1796837470000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "Dec 9, 2026",
       "strong": true,
       "promo": false
     }
