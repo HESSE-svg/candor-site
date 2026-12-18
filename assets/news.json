@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-18T06:30:24.566Z",
+  "builtAt": "2026-12-18T12:26:53.381Z",
   "count": 10,
   "items": [
     {
@@ -31,20 +31,6 @@
       "promo": false
     },
     {
-      "title": "TalkingTech Podcast: Are law firms sitting on a data time bomb?",
-      "link": "https://legaltechnology.com/talkingtech-podcast-are-law-firms-sitting-on-a-data-time-bomb/",
-      "desc": "As law firms race to adopt AI, could the information they have accumulated over decades become one of their biggest liabilities? In our latest TalkingTech podcast, Morae Global's chief product []…",
-      "date": "Thu, 17 Dec 2026 15:30:39 +0000",
-      "img": "https://legaltechnology.com/wp-content/uploads/2026/12/Podcast-3.png",
-      "source": "Legal IT Insider",
-      "ts": 1797521439000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "Today",
-      "strong": false,
-      "promo": false
-    },
-    {
       "title": "2026/27 Reflections Predictions with Pillsbury's chief AI officer, Oz Benamram",
       "link": "https://legaltechnology.com/2026-27-reflections-predictions-with-pillsburys-chief-ai-officer-oz-benamram/",
       "desc": "At Pillsbury, chief AI officer Oz Benamram says that 2026 has seen significant and surprising shifts in the legal AI market technology adoption patterns. Early findings from his SKILLS community…",
@@ -59,6 +45,20 @@
       "promo": false
     },
     {
+      "title": "AL Interview: Robert Mahari, Head of Claude for Legal",
+      "link": "https://www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal/",
+      "desc": "Anthropic made a major splash when it launched into the legal vertical. In this AL Interview, Robert Mahari, Head of Claude for Legal, and who",
+      "date": "Thu, 17 Dec 2026 08:01:35 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-07.41.08.png",
+      "source": "Artificial Lawyer",
+      "ts": 1797494495000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "Yesterday",
+      "strong": true,
+      "promo": false
+    },
+    {
       "title": "Legal Researchers Using Claude Can Now Access The Library at LexBlog for Legal Commentary and Analysis",
       "link": "https://www.lawnext.com/2026/12/legal-researchers-using-claude-can-now-access-the-library-at-lexblog-for-legal-commentary-and-analysis.html",
       "desc": "You may know LexBlog as a longstanding publishing platform for legal blogs. But what you may not know is that it has also launched an ambitious project to preserve legal commentary, client alerts…",
@@ -69,6 +69,34 @@
       "topic": "firms",
       "topicLabel": "Firms & practice",
       "when": "Yesterday",
+      "strong": true,
+      "promo": false
+    },
+    {
+      "title": "Buying Legal AI Starts Before the Demo",
+      "link": "https://www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo/",
+      "desc": "By Suzanna O'Donohue, LexisNexis. A demo shows what a tool can do. Your baseline tells you whether it matters to your business. I really appreciated",
+      "date": "Wed, 16 Dec 2026 11:03:29 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-10.47.24.png",
+      "source": "Artificial Lawyer",
+      "ts": 1797419009000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "2 days ago",
+      "strong": true,
+      "promo": false
+    },
+    {
+      "title": "AL Interview: Jason Boehmig – OpenAI + Astra for Law",
+      "link": "https://www.artificiallawyer.com/2026/12/16/al-interview-jason-boehmig-openai-astra-for-law/",
+      "desc": "In this in-depth Artificial Lawyer interview with Jason Boehmig, who is heading OpenAI’s Astra for Law, we explore many important questions, such as: is OpenAI",
+      "date": "Wed, 16 Dec 2026 09:12:42 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-08.53.43.png",
+      "source": "Artificial Lawyer",
+      "ts": 1797412362000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "2 days ago",
       "strong": true,
       "promo": false
     },
@@ -101,20 +129,6 @@
       "promo": false
     },
     {
-      "title": "26/7 Reflections Predictions with Ilona Logvinova, chief AI officer at Herbert Smith Freehills Kramer",
-      "link": "https://legaltechnology.com/26-7-reflections-predictions-with-ilona-logvinova-chief-ai-officer-at-herbert-smith-freehills-kramer/",
-      "desc": "At Herbert Smith Freehills Kramer, chief AI officer Ilona Logvinova says that 2026 has been a year of building momentum, talent and AI capabilities. Highlights include hiring six legal engineers…",
-      "date": "Tue, 15 Dec 2026 14:20:38 +0000",
-      "img": "https://legaltechnology.com/wp-content/uploads/2026/12/267-Ilona-1.png",
-      "source": "Legal IT Insider",
-      "ts": 1797344438000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
-      "when": "2 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
       "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot",
       "link": "https://www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
       "desc": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically…",
@@ -125,20 +139,6 @@
       "topic": "firms",
       "topicLabel": "Firms & practice",
       "when": "Dec 10, 2026",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "The question that matters more than which AI model you’re using",
-      "link": "https://blogs.thomsonreuters.com/legal-blog/what-to-ask-a-legal-ai-vendor-about-content/",
-      "desc": "Five questions in-house teams should ask any legal AI vendor about where its content comes from When legal departments The post The question that matters more than which AI model you’re using…",
-      "date": "Wed, 09 Dec 2026 17:31:10 +0000",
-      "img": "https://blogs.thomsonreuters.com/legal-blog/wp-content/uploads/sites/19/2026/03/231765_566235954-400x225.webp",
-      "source": "Thomson Reuters",
-      "ts": 1796837470000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "Dec 9, 2026",
       "strong": true,
       "promo": false
     }
