@@ -1,35 +1,7 @@
 {
-  "builtAt": "2026-12-20T06:29:40.458Z",
+  "builtAt": "2026-12-20T12:24:45.009Z",
   "count": 10,
   "items": [
-    {
-      "title": "Defense Firms: We Gotta Mind The Gap",
-      "link": "https://abovethelaw.com/2026/12/defense-firms-we-gotta-mind-the-gap/",
-      "desc": "For defense firms that bill by the hour, technology and AI decrease billable time and profit. The post Defense Firms: We Gotta Mind The Gap appeared first on Above the Law .",
-      "date": "Fri, 18 Dec 2026 22:15:00 +0000",
-      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2017/09/overtime-weekly-time-sheet-billable-hours-billing-hours.jpg",
-      "source": "Above the Law",
-      "ts": 1797632100000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "Yesterday",
-      "strong": false,
-      "promo": false
-    },
-    {
-      "title": "2026/27 Reflections Predictions with Amir Mehdi, CIO for strategic data at Deutsche Bank",
-      "link": "https://legaltechnology.com/2026-27-reflections-predictions-with-cio-for-strategic-data-at-deutsche-bank-with-amir-mehdi/",
-      "desc": "At Deutsche Bank, CIO for strategic data Amir Mehdi, formerly CIO for legal and head office functions at Barclays, says that 2026 has seen an extraordinary acceleration in legal AI [] The post…",
-      "date": "Fri, 18 Dec 2026 16:22:58 +0000",
-      "img": "https://legaltechnology.com/wp-content/uploads/2026/12/267-Catie-1.png",
-      "source": "Legal IT Insider",
-      "ts": 1797610978000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
-      "when": "Yesterday",
-      "strong": false,
-      "promo": false
-    },
     {
       "title": "The best AI tool is worthless if no one at your company uses it",
       "link": "https://blogs.thomsonreuters.com/legal-blog/the-best-ai-tool-is-worthless-if-no-one-at-your-company-uses-it/",
@@ -87,6 +59,20 @@
       "promo": false
     },
     {
+      "title": "AL Interview: Robert Mahari, Head of Claude for Legal",
+      "link": "https://www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal/",
+      "desc": "Anthropic made a major splash when it launched into the legal vertical. In this AL Interview, Robert Mahari, Head of Claude for Legal, and who",
+      "date": "Thu, 17 Dec 2026 08:01:35 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-07.41.08.png",
+      "source": "Artificial Lawyer",
+      "ts": 1797494495000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "3 days ago",
+      "strong": true,
+      "promo": false
+    },
+    {
       "title": "Legal Researchers Using Claude Can Now Access The Library at LexBlog for Legal Commentary and Analysis",
       "link": "https://www.lawnext.com/2026/12/legal-researchers-using-claude-can-now-access-the-library-at-lexblog-for-legal-commentary-and-analysis.html",
       "desc": "You may know LexBlog as a longstanding publishing platform for legal blogs. But what you may not know is that it has also launched an ambitious project to preserve legal commentary, client alerts…",
@@ -97,6 +83,34 @@
       "topic": "firms",
       "topicLabel": "Firms & practice",
       "when": "3 days ago",
+      "strong": true,
+      "promo": false
+    },
+    {
+      "title": "Buying Legal AI Starts Before the Demo",
+      "link": "https://www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo/",
+      "desc": "By Suzanna O'Donohue, LexisNexis. A demo shows what a tool can do. Your baseline tells you whether it matters to your business. I really appreciated",
+      "date": "Wed, 16 Dec 2026 11:03:29 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-10.47.24.png",
+      "source": "Artificial Lawyer",
+      "ts": 1797419009000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "4 days ago",
+      "strong": true,
+      "promo": false
+    },
+    {
+      "title": "AL Interview: Jason Boehmig – OpenAI + Astra for Law",
+      "link": "https://www.artificiallawyer.com/2026/12/16/al-interview-jason-boehmig-openai-astra-for-law/",
+      "desc": "In this in-depth Artificial Lawyer interview with Jason Boehmig, who is heading OpenAI’s Astra for Law, we explore many important questions, such as: is OpenAI",
+      "date": "Wed, 16 Dec 2026 09:12:42 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-08.53.43.png",
+      "source": "Artificial Lawyer",
+      "ts": 1797412362000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "4 days ago",
       "strong": true,
       "promo": false
     },
@@ -125,20 +139,6 @@
       "topic": "courts",
       "topicLabel": "Courts & sanctions",
       "when": "4 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot",
-      "link": "https://www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
-      "desc": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically…",
-      "date": "Thu, 10 Dec 2026 14:08:47 +0000",
-      "img": "https://www.lawnext.com/wp-content/uploads/2026/12/Infohive-MCP-In-Action.png",
-      "source": "LawNext",
-      "ts": 1796911727000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "Dec 10, 2026",
       "strong": true,
       "promo": false
     }
