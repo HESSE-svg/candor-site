@@ -1,7 +1,35 @@
 {
-  "builtAt": "2026-12-21T18:25:00.262Z",
+  "builtAt": "2026-12-22T00:38:37.685Z",
   "count": 10,
   "items": [
+    {
+      "title": "Law Firm AI Procurement Strategy: No Easy Button",
+      "link": "https://abovethelaw.com/2026/12/law-firm-ai-procurement-strategy-no-easy-button/",
+      "desc": "Know what the exit costs before you sign, not after. Don’t let any one tool become so embedded that switching means starting over. The post Law Firm AI Procurement Strategy: No Easy Button…",
+      "date": "Mon, 21 Dec 2026 23:15:00 +0000",
+      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2026/11/GettyImages-2263341733.jpg",
+      "source": "Above the Law",
+      "ts": 1797894900000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
+    {
+      "title": "The AI Fee Proposal Should Explain What The Client Gets To Keep",
+      "link": "https://abovethelaw.com/2026/12/the-ai-fee-proposal-should-explain-what-the-client-gets-to-keep/",
+      "desc": "Someone has to specify what the client is buying and what remains usable afterward. The post The AI Fee Proposal Should Explain What The Client Gets To Keep appeared first on Above the Law .",
+      "date": "Mon, 21 Dec 2026 22:35:00 +0000",
+      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2024/01/artificial-intelligence-3382507_1280.jpg",
+      "source": "Above the Law",
+      "ts": 1797892500000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "Scaling AI without losing control: Lessons from Thomson Reuters",
       "link": "https://blogs.thomsonreuters.com/legal-blog/scaling-ai-without-losing-control-lessons-from-thomson-reuters/",
@@ -40,20 +68,6 @@
       "ts": 1797610348000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "3 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "An Illinois Judge Throws The AI Baby Out With The Bathwater",
-      "link": "https://abovethelaw.com/2026/12/an-illinois-judge-throws-the-ai-baby-out-with-the-bathwater/",
-      "desc": "Arguments should be evaluated on their merits, not on where they came from. The post An Illinois Judge Throws The AI Baby Out With The Bathwater appeared first on Above the Law .",
-      "date": "Thu, 17 Dec 2026 23:16:00 +0000",
-      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2019/07/Baby-Boy.jpg",
-      "source": "Above the Law",
-      "ts": 1797549360000,
-      "topic": "courts",
-      "topicLabel": "Courts & sanctions",
       "when": "3 days ago",
       "strong": true,
       "promo": false
@@ -122,20 +136,6 @@
       "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-08.53.43.png",
       "source": "Artificial Lawyer",
       "ts": 1797412362000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
-      "when": "5 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Why legal AI needs a human expert behind every answer",
-      "link": "https://blogs.thomsonreuters.com/legal-blog/the-ai-error-that-isnt-a-hallucination/",
-      "desc": "Here’s a common misconception about AI in legal work: that it has made human editorial review less necessary. In The post Why legal AI needs a human expert behind every answer appeared first on…",
-      "date": "Tue, 15 Dec 2026 22:07:05 +0000",
-      "img": "https://blogs.thomsonreuters.com/legal-blog/wp-content/uploads/sites/19/2026/03/AdobeStock_670235255-400x225.webp",
-      "source": "Thomson Reuters",
-      "ts": 1797372425000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
       "when": "5 days ago",
