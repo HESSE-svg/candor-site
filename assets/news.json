@@ -1,7 +1,35 @@
 {
-  "builtAt": "2026-12-22T18:25:31.140Z",
+  "builtAt": "2026-12-23T00:39:39.225Z",
   "count": 10,
   "items": [
+    {
+      "title": "Clio’s Joshua Lenon on what the 2026 Legal Trends Report Reveals about AI’s ROI for Law Firms",
+      "link": "https://www.lawnext.com/2026/12/clios-joshua-lenon-on-what-the-2026-legal-trends-report-reveals-about-ais-roi-for-law-firms.html",
+      "desc": "Law firms using Clio's AI tools are earning more per lawyer, billing more hours and collecting more of what they bill, according to Clio's 2026 Legal Trends Report. In this episode of LawNext,…",
+      "date": "Tue, 22 Dec 2026 21:32:28 +0000",
+      "img": "https://www.lawnext.com/wp-content/uploads/2026/12/LawNext-podcast_-AIs-return.png",
+      "source": "LawNext",
+      "ts": 1797975148000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
+    {
+      "title": "Can AI Skills Save Law Students From Biglaw’s AI Hiring Squeeze?",
+      "link": "https://abovethelaw.com/2026/12/can-ai-skills-save-law-students-from-biglaws-ai-hiring-squeeze/",
+      "desc": "The very technology threatening traditional associate work could help graduates land coveted jobs. The post Can AI Skills Save Law Students From Biglaw’s AI Hiring Squeeze? appeared first on Above…",
+      "date": "Tue, 22 Dec 2026 19:32:00 +0000",
+      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2026/08/GettyImages-2192183415.jpg",
+      "source": "Above the Law",
+      "ts": 1797967920000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "Law Firm AI Procurement Strategy: No Easy Button",
       "link": "https://abovethelaw.com/2026/12/law-firm-ai-procurement-strategy-no-easy-button/",
@@ -12,7 +40,7 @@
       "ts": 1797894900000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -26,7 +54,7 @@
       "ts": 1797892500000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -110,34 +138,6 @@
       "ts": 1797431124000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "6 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Buying Legal AI Starts Before the Demo",
-      "link": "https://www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo/",
-      "desc": "By Suzanna O'Donohue, LexisNexis. A demo shows what a tool can do. Your baseline tells you whether it matters to your business. I really appreciated",
-      "date": "Wed, 16 Dec 2026 11:03:29 +0000",
-      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-10.47.24.png",
-      "source": "Artificial Lawyer",
-      "ts": 1797419009000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
-      "when": "6 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "AL Interview: Jason Boehmig – OpenAI + Astra for Law",
-      "link": "https://www.artificiallawyer.com/2026/12/16/al-interview-jason-boehmig-openai-astra-for-law/",
-      "desc": "In this in-depth Artificial Lawyer interview with Jason Boehmig, who is heading OpenAI’s Astra for Law, we explore many important questions, such as: is OpenAI",
-      "date": "Wed, 16 Dec 2026 09:12:42 +0000",
-      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-08.53.43.png",
-      "source": "Artificial Lawyer",
-      "ts": 1797412362000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
       "when": "6 days ago",
       "strong": true,
       "promo": false
