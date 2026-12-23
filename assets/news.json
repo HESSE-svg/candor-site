@@ -1,7 +1,21 @@
 {
-  "builtAt": "2026-12-23T12:27:43.972Z",
+  "builtAt": "2026-12-23T18:25:44.843Z",
   "count": 10,
   "items": [
+    {
+      "title": "Wearable And Biosensing Patent Filings Surge As AI Reshapes The Healthtech Landscape",
+      "link": "https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/",
+      "desc": "Wearable health technology innovation is growing rapidly, with a patent applications surging by 87% from 2024 to 2025, according to a new report by Patsnap. The post Wearable And Biosensing Patent…",
+      "date": "Wed, 23 Dec 2026 15:03:00 +0000",
+      "img": "https://medcitynews.com/wp-content/uploads/sites/7/2017/08/GettyImages-510786414.jpg",
+      "source": "Above the Law",
+      "ts": 1798038180000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "Clio’s Joshua Lenon on what the 2026 Legal Trends Report Reveals about AI’s ROI for Law Firms",
       "link": "https://www.lawnext.com/2026/12/clios-joshua-lenon-on-what-the-2026-legal-trends-report-reveals-about-ais-roi-for-law-firms.html",
@@ -45,20 +59,6 @@
       "promo": false
     },
     {
-      "title": "The AI Fee Proposal Should Explain What The Client Gets To Keep",
-      "link": "https://abovethelaw.com/2026/12/the-ai-fee-proposal-should-explain-what-the-client-gets-to-keep/",
-      "desc": "Someone has to specify what the client is buying and what remains usable afterward. The post The AI Fee Proposal Should Explain What The Client Gets To Keep appeared first on Above the Law .",
-      "date": "Mon, 21 Dec 2026 22:35:00 +0000",
-      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2024/01/artificial-intelligence-3382507_1280.jpg",
-      "source": "Above the Law",
-      "ts": 1797892500000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "Yesterday",
-      "strong": true,
-      "promo": false
-    },
-    {
       "title": "Scaling AI without losing control: Lessons from Thomson Reuters",
       "link": "https://blogs.thomsonreuters.com/legal-blog/scaling-ai-without-losing-control-lessons-from-thomson-reuters/",
       "desc": "The challenge is no longer simply experimenting with AI. It is deciding where to scale it, how quickly to move The post Scaling AI without losing control: Lessons from Thomson Reuters appeared…",
@@ -68,7 +68,7 @@
       "ts": 1797863356000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Yesterday",
+      "when": "2 days ago",
       "strong": true,
       "promo": false
     },
@@ -96,7 +96,7 @@
       "ts": 1797610348000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "4 days ago",
+      "when": "5 days ago",
       "strong": true,
       "promo": false
     },
@@ -110,7 +110,7 @@
       "ts": 1797527246000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "5 days ago",
+      "when": "6 days ago",
       "strong": true,
       "promo": false
     },
@@ -138,7 +138,7 @@
       "ts": 1797431124000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "6 days ago",
+      "when": "Dec 16, 2026",
       "strong": true,
       "promo": false
     }
