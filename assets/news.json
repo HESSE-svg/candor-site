@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-24T00:38:56.432Z",
+  "builtAt": "2026-12-24T06:32:26.022Z",
   "count": 10,
   "items": [
     {
@@ -115,20 +115,6 @@
       "promo": false
     },
     {
-      "title": "AL Interview: Robert Mahari, Head of Claude for Legal",
-      "link": "https://www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal/",
-      "desc": "Anthropic made a major splash when it launched into the legal vertical. In this AL Interview, Robert Mahari, Head of Claude for Legal, and who",
-      "date": "Thu, 17 Dec 2026 08:01:35 +0000",
-      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-07.41.08.png",
-      "source": "Artificial Lawyer",
-      "ts": 1797494495000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
-      "when": "6 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
       "title": "Legal Researchers Using Claude Can Now Access The Library at LexBlog for Legal Commentary and Analysis",
       "link": "https://www.lawnext.com/2026/12/legal-researchers-using-claude-can-now-access-the-library-at-lexblog-for-legal-commentary-and-analysis.html",
       "desc": "You may know LexBlog as a longstanding publishing platform for legal blogs. But what you may not know is that it has also launched an ambitious project to preserve legal commentary, client alerts…",
@@ -139,6 +125,20 @@
       "topic": "firms",
       "topicLabel": "Firms & practice",
       "when": "Dec 16, 2026",
+      "strong": true,
+      "promo": false
+    },
+    {
+      "title": "Why legal AI needs a human expert behind every answer",
+      "link": "https://blogs.thomsonreuters.com/legal-blog/the-ai-error-that-isnt-a-hallucination/",
+      "desc": "Here’s a common misconception about AI in legal work: that it has made human editorial review less necessary. In The post Why legal AI needs a human expert behind every answer appeared first on…",
+      "date": "Tue, 15 Dec 2026 22:07:05 +0000",
+      "img": "https://blogs.thomsonreuters.com/legal-blog/wp-content/uploads/sites/19/2026/03/AdobeStock_670235255-400x225.webp",
+      "source": "Thomson Reuters",
+      "ts": 1797372425000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "Dec 15, 2026",
       "strong": true,
       "promo": false
     }
