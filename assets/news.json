@@ -1,7 +1,21 @@
 {
-  "builtAt": "2026-12-24T12:27:28.909Z",
+  "builtAt": "2026-12-24T18:24:57.039Z",
   "count": 10,
   "items": [
+    {
+      "title": "Law Firm Leverage: We Hardly Know You",
+      "link": "https://abovethelaw.com/2026/12/law-firm-leverage-we-hardly-know-you/",
+      "desc": "With the advent and increasing sophistication of AI, that model is challenged. The post Law Firm Leverage: We Hardly Know You appeared first on Above the Law .",
+      "date": "Wed, 23 Dec 2026 18:44:54 +0000",
+      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2016/05/Biglaw-partner-associate-ratio-leverage.jpg",
+      "source": "Above the Law",
+      "ts": 1798051494000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Today",
+      "strong": false,
+      "promo": false
+    },
     {
       "title": "Wearable And Biosensing Patent Filings Surge As AI Reshapes The Healthtech Landscape",
       "link": "https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/",
@@ -12,7 +26,7 @@
       "ts": 1798038180000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -45,20 +59,6 @@
       "promo": false
     },
     {
-      "title": "Law Firm AI Procurement Strategy: No Easy Button",
-      "link": "https://abovethelaw.com/2026/12/law-firm-ai-procurement-strategy-no-easy-button/",
-      "desc": "Know what the exit costs before you sign, not after. Don’t let any one tool become so embedded that switching means starting over. The post Law Firm AI Procurement Strategy: No Easy Button…",
-      "date": "Mon, 21 Dec 2026 23:15:00 +0000",
-      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2026/11/GettyImages-2263341733.jpg",
-      "source": "Above the Law",
-      "ts": 1797894900000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "2 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
       "title": "Scaling AI without losing control: Lessons from Thomson Reuters",
       "link": "https://blogs.thomsonreuters.com/legal-blog/scaling-ai-without-losing-control-lessons-from-thomson-reuters/",
       "desc": "The challenge is no longer simply experimenting with AI. It is deciding where to scale it, how quickly to move The post Scaling AI without losing control: Lessons from Thomson Reuters appeared…",
@@ -68,20 +68,6 @@
       "ts": 1797863356000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "2 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Startup Corner: Aavalynx uses AI to rethink dispute resolution",
-      "link": "https://legaltechnology.com/startup-corner-aavalynx-uses-ai-to-rethink-dispute-resolution/",
-      "desc": "Founded by former disputes lawyer Hanna Roos and applied mathematics major Lauri Hyry, Aavalynx is challenging traditional approaches to litigation with an AI-powered platform that helps in-house…",
-      "date": "Mon, 21 Dec 2026 11:36:55 +0000",
-      "img": "https://legaltechnology.com/wp-content/uploads/2026/12/StartUp-Corner-7.png",
-      "source": "Legal IT Insider",
-      "ts": 1797853015000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
       "when": "3 days ago",
       "strong": true,
       "promo": false
@@ -96,7 +82,7 @@
       "ts": 1797610348000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "5 days ago",
+      "when": "6 days ago",
       "strong": true,
       "promo": false
     },
@@ -110,20 +96,20 @@
       "ts": 1797527246000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "6 days ago",
+      "when": "Dec 17, 2026",
       "strong": true,
       "promo": false
     },
     {
-      "title": "AL Interview: Robert Mahari, Head of Claude for Legal",
-      "link": "https://www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal/",
-      "desc": "Anthropic made a major splash when it launched into the legal vertical. In this AL Interview, Robert Mahari, Head of Claude for Legal, and who",
-      "date": "Thu, 17 Dec 2026 08:01:35 +0000",
-      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-07.41.08.png",
-      "source": "Artificial Lawyer",
-      "ts": 1797494495000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
+      "title": "2026/27 Reflections Predictions with Pillsbury's chief AI officer, Oz Benamram",
+      "link": "https://legaltechnology.com/2026-27-reflections-predictions-with-pillsburys-chief-ai-officer-oz-benamram/",
+      "desc": "At Pillsbury, chief AI officer Oz Benamram says that 2026 has seen significant and surprising shifts in the legal AI market technology adoption patterns. Early findings from his SKILLS community…",
+      "date": "Thu, 17 Dec 2026 13:52:55 +0000",
+      "img": "https://legaltechnology.com/wp-content/uploads/2026/12/267-Oz-1.png",
+      "source": "Legal IT Insider",
+      "ts": 1797515575000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
       "when": "Dec 17, 2026",
       "strong": true,
       "promo": false
@@ -139,6 +125,20 @@
       "topic": "firms",
       "topicLabel": "Firms & practice",
       "when": "Dec 16, 2026",
+      "strong": true,
+      "promo": false
+    },
+    {
+      "title": "Why legal AI needs a human expert behind every answer",
+      "link": "https://blogs.thomsonreuters.com/legal-blog/the-ai-error-that-isnt-a-hallucination/",
+      "desc": "Here’s a common misconception about AI in legal work: that it has made human editorial review less necessary. In The post Why legal AI needs a human expert behind every answer appeared first on…",
+      "date": "Tue, 15 Dec 2026 22:07:05 +0000",
+      "img": "https://blogs.thomsonreuters.com/legal-blog/wp-content/uploads/sites/19/2026/03/AdobeStock_670235255-400x225.webp",
+      "source": "Thomson Reuters",
+      "ts": 1797372425000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "Dec 15, 2026",
       "strong": true,
       "promo": false
     }
