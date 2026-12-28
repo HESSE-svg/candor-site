@@ -1,7 +1,21 @@
 {
-  "builtAt": "2026-12-28T12:28:52.883Z",
+  "builtAt": "2026-12-28T18:25:35.193Z",
   "count": 10,
   "items": [
+    {
+      "title": "Why the company behind your AI matters as much as the AI itself",
+      "link": "https://blogs.thomsonreuters.com/legal-blog/legal-department-ai-vendor-due-diligence/",
+      "desc": "Here’s a question that rarely comes up in an AI vendor demo, but probably should be one of the The post Why the company behind your AI matters as much as the AI itself appeared first on Thomson…",
+      "date": "Mon, 28 Dec 2026 14:00:39 +0000",
+      "img": "https://blogs.thomsonreuters.com/legal-blog/wp-content/uploads/sites/19/2026/08/AdobeStock_511518953-400x225.webp",
+      "source": "Thomson Reuters",
+      "ts": 1798466439000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "The One About Prompt Portability When Lawyers Depart A Firm",
       "link": "https://www.myshingle.com/2026/12/the-one-about-prompt-portability-when-lawyers-depart-a-firm/",
@@ -40,7 +54,7 @@
       "ts": 1798038180000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "4 days ago",
+      "when": "5 days ago",
       "strong": true,
       "promo": false
     },
@@ -68,7 +82,7 @@
       "ts": 1797863356000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "6 days ago",
+      "when": "Dec 21, 2026",
       "strong": true,
       "promo": false
     },
@@ -125,20 +139,6 @@
       "topic": "business",
       "topicLabel": "Business of legal tech",
       "when": "Dec 17, 2026",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Legal Researchers Using Claude Can Now Access The Library at LexBlog for Legal Commentary and Analysis",
-      "link": "https://www.lawnext.com/2026/12/legal-researchers-using-claude-can-now-access-the-library-at-lexblog-for-legal-commentary-and-analysis.html",
-      "desc": "You may know LexBlog as a longstanding publishing platform for legal blogs. But what you may not know is that it has also launched an ambitious project to preserve legal commentary, client alerts…",
-      "date": "Wed, 16 Dec 2026 14:25:24 +0000",
-      "img": "https://www.lawnext.com/wp-content/uploads/2026/12/LibraryAtLexBlog-Featured.jpg",
-      "source": "LawNext",
-      "ts": 1797431124000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "Dec 16, 2026",
       "strong": true,
       "promo": false
     }
