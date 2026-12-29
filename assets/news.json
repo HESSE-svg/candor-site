@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-29T12:27:39.700Z",
+  "builtAt": "2026-12-29T18:26:34.156Z",
   "count": 10,
   "items": [
     {
@@ -26,7 +26,7 @@
       "ts": 1798466439000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
