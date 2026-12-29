@@ -1,7 +1,21 @@
 {
-  "builtAt": "2026-12-28T18:25:35.193Z",
+  "builtAt": "2026-12-29T00:48:01.201Z",
   "count": 10,
   "items": [
+    {
+      "title": "Give Associates A Place In The AI Development Budget",
+      "link": "https://abovethelaw.com/2026/12/give-associates-a-place-in-the-ai-development-budget/",
+      "desc": "Agreeing with a confident system provides weak evidence of independent competence. The post Give Associates A Place In The AI Development Budget appeared first on Above the Law .",
+      "date": "Mon, 28 Dec 2026 20:01:00 +0000",
+      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2025/08/GettyImages-1475813704-scaled.jpg",
+      "source": "Above the Law",
+      "ts": 1798488060000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "Why the company behind your AI matters as much as the AI itself",
       "link": "https://blogs.thomsonreuters.com/legal-blog/legal-department-ai-vendor-due-diligence/",
@@ -26,7 +40,7 @@
       "ts": 1798146240000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "3 days ago",
+      "when": "4 days ago",
       "strong": true,
       "promo": false
     },
@@ -40,21 +54,7 @@
       "ts": 1798143480000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "3 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Wearable And Biosensing Patent Filings Surge As AI Reshapes The Healthtech Landscape",
-      "link": "https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/",
-      "desc": "Wearable health technology innovation is growing rapidly, with a patent applications surging by 87% from 2024 to 2025, according to a new report by Patsnap. The post Wearable And Biosensing Patent…",
-      "date": "Wed, 23 Dec 2026 15:03:00 +0000",
-      "img": "https://medcitynews.com/wp-content/uploads/sites/7/2017/08/GettyImages-510786414.jpg",
-      "source": "Above the Law",
-      "ts": 1798038180000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
-      "when": "5 days ago",
+      "when": "4 days ago",
       "strong": true,
       "promo": false
     },
@@ -68,7 +68,7 @@
       "ts": 1797975148000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "5 days ago",
+      "when": "6 days ago",
       "strong": true,
       "promo": false
     },
