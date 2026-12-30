@@ -1,7 +1,35 @@
 {
-  "builtAt": "2026-12-29T18:26:34.156Z",
+  "builtAt": "2026-12-30T00:40:01.383Z",
   "count": 10,
   "items": [
+    {
+      "title": "3 questions oil and gas General Counsel should ask before trusting AI output",
+      "link": "https://blogs.thomsonreuters.com/legal-blog/ai-in-oil-and-gas-legal-3-questions-for-general-counsel/",
+      "desc": "When AI is part of your team’s daily work, you’re still accountable for what it produces. In oil and gas, The post 3 questions oil and gas General Counsel should ask before trusting AI output…",
+      "date": "Tue, 29 Dec 2026 20:10:19 +0000",
+      "img": "https://blogs.thomsonreuters.com/legal-blog/wp-content/uploads/sites/19/2026/12/AdobeStock_1708443607_2560q85-400x225.webp",
+      "source": "Thomson Reuters",
+      "ts": 1798575019000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
+    {
+      "title": "AI Omissions: Something Just Doesn’t Look Right",
+      "link": "https://abovethelaw.com/2026/12/ai-omissions-something-just-doesnt-look-right/",
+      "desc": "How do you verify something you don't know exists? The post AI Omissions: Something Just Doesn’t Look Right appeared first on Above the Law .",
+      "date": "Tue, 29 Dec 2026 19:02:00 +0000",
+      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2015/06/confused-confusion-puzzled-scratch-head.jpg",
+      "source": "Above the Law",
+      "ts": 1798570920000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "Give Associates A Place In The AI Development Budget",
       "link": "https://abovethelaw.com/2026/12/give-associates-a-place-in-the-ai-development-budget/",
@@ -12,7 +40,7 @@
       "ts": 1798488060000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -40,21 +68,7 @@
       "ts": 1798146240000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "4 days ago",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Law Firms And AI Hallucinations: We’re Insured, Right?",
-      "link": "https://abovethelaw.com/2026/12/law-firms-and-ai-hallucinations-were-insured-right/",
-      "desc": "If the application representations turn out to be incorrect, the carriers could then deny coverage once a claim is made. The post Law Firms And AI Hallucinations: We’re Insured, Right? appeared…",
-      "date": "Thu, 24 Dec 2026 20:18:00 +0000",
-      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2024/02/artificial-intelligence-4389372_1280.jpg",
-      "source": "Above the Law",
-      "ts": 1798143480000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "4 days ago",
+      "when": "5 days ago",
       "strong": true,
       "promo": false
     },
@@ -68,7 +82,7 @@
       "ts": 1797975148000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "6 days ago",
+      "when": "Dec 22, 2026",
       "strong": true,
       "promo": false
     },
@@ -83,20 +97,6 @@
       "topic": "business",
       "topicLabel": "Business of legal tech",
       "when": "Dec 21, 2026",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "The best AI tool is worthless if no one at your company uses it",
-      "link": "https://blogs.thomsonreuters.com/legal-blog/the-best-ai-tool-is-worthless-if-no-one-at-your-company-uses-it/",
-      "desc": "Legal tech has a long history of impressive demos that never made it into daily use. A tool can The post The best AI tool is worthless if no one at your company uses it appeared first on Thomson…",
-      "date": "Fri, 18 Dec 2026 16:12:28 +0000",
-      "img": "https://blogs.thomsonreuters.com/legal-blog/wp-content/uploads/sites/19/2025/09/AdobeStock_1618418121-400x225.webp",
-      "source": "Thomson Reuters",
-      "ts": 1797610348000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
-      "when": "Dec 18, 2026",
       "strong": true,
       "promo": false
     },
@@ -129,16 +129,16 @@
       "promo": false
     },
     {
-      "title": "AL Interview: Robert Mahari, Head of Claude for Legal",
-      "link": "https://www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal/",
-      "desc": "Anthropic made a major splash when it launched into the legal vertical. In this AL Interview, Robert Mahari, Head of Claude for Legal, and who",
-      "date": "Thu, 17 Dec 2026 08:01:35 +0000",
-      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-07.41.08.png",
-      "source": "Artificial Lawyer",
-      "ts": 1797494495000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
-      "when": "Dec 17, 2026",
+      "title": "Legal Researchers Using Claude Can Now Access The Library at LexBlog for Legal Commentary and Analysis",
+      "link": "https://www.lawnext.com/2026/12/legal-researchers-using-claude-can-now-access-the-library-at-lexblog-for-legal-commentary-and-analysis.html",
+      "desc": "You may know LexBlog as a longstanding publishing platform for legal blogs. But what you may not know is that it has also launched an ambitious project to preserve legal commentary, client alerts…",
+      "date": "Wed, 16 Dec 2026 14:25:24 +0000",
+      "img": "https://www.lawnext.com/wp-content/uploads/2026/12/LibraryAtLexBlog-Featured.jpg",
+      "source": "LawNext",
+      "ts": 1797431124000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Dec 16, 2026",
       "strong": true,
       "promo": false
     }
