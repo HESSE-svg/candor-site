@@ -1,7 +1,21 @@
 {
-  "builtAt": "2026-12-30T12:28:35.051Z",
+  "builtAt": "2026-12-30T18:25:43.719Z",
   "count": 10,
   "items": [
+    {
+      "title": "Florida’s Agentic AI Ethics Opinion: Mostly Right. If Only It Knew When to Stop",
+      "link": "https://abovethelaw.com/2026/12/floridas-agentic-ai-ethics-opinion-mostly-right-if-only-it-knew-when-to-stop/",
+      "desc": "Why can’t we just say the lawyer is responsible for what the AI does and leave it at that rather than impose requirements that defeat the time-saving purpose of agent use? The post Florida’s…",
+      "date": "Wed, 30 Dec 2026 17:49:00 +0000",
+      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2025/06/GettyImages-2215793111.jpg",
+      "source": "Above the Law",
+      "ts": 1798652940000,
+      "topic": "rules",
+      "topicLabel": "Rules & ethics",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "3 questions oil and gas General Counsel should ask before trusting AI output",
       "link": "https://blogs.thomsonreuters.com/legal-blog/ai-in-oil-and-gas-legal-3-questions-for-general-counsel/",
@@ -54,21 +68,7 @@
       "ts": 1798466439000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Yesterday",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "The One About Prompt Portability When Lawyers Depart A Firm",
-      "link": "https://www.myshingle.com/2026/12/the-one-about-prompt-portability-when-lawyers-depart-a-firm/",
-      "desc": "Lawyers should take appropriate measures to preserve their rights to use AI-related resources and methodologies following departure. The post The One About Prompt Portability When Lawyers Depart A…",
-      "date": "Thu, 24 Dec 2026 21:04:00 +0000",
-      "img": "https://images.bannerbear.com/direct/y0aJ23zRDdqMxX4OGl/requests/000/172/592/584/R7NlW8nEzjy44d4LYmvbxgLyP/71450e9fdea69aa4c682663e02bbe2ac32846501.png",
-      "source": "Above the Law",
-      "ts": 1798146240000,
-      "topic": "business",
-      "topicLabel": "Business of legal tech",
-      "when": "5 days ago",
+      "when": "2 days ago",
       "strong": true,
       "promo": false
     },
