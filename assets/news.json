@@ -1,7 +1,21 @@
 {
-  "builtAt": "2026-12-30T18:25:43.719Z",
+  "builtAt": "2026-12-31T00:37:55.914Z",
   "count": 10,
   "items": [
+    {
+      "title": "AI And The Future Of The Small Law Firm",
+      "link": "https://abovethelaw.com/2026/12/ai-and-the-future-of-the-small-law-firm/",
+      "desc": "Client emails have grown longer, more detailed, and more formal. The post AI And The Future Of The Small Law Firm appeared first on Above the Law .",
+      "date": "Wed, 30 Dec 2026 19:03:00 +0000",
+      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2025/08/GettyImages-1475813704-scaled.jpg",
+      "source": "Above the Law",
+      "ts": 1798657380000,
+      "topic": "firms",
+      "topicLabel": "Firms & practice",
+      "when": "Today",
+      "strong": true,
+      "promo": false
+    },
     {
       "title": "Florida’s Agentic AI Ethics Opinion: Mostly Right. If Only It Knew When to Stop",
       "link": "https://abovethelaw.com/2026/12/floridas-agentic-ai-ethics-opinion-mostly-right-if-only-it-knew-when-to-stop/",
@@ -26,7 +40,7 @@
       "ts": 1798575019000,
       "topic": "firms",
       "topicLabel": "Firms & practice",
-      "when": "Today",
+      "when": "Yesterday",
       "strong": true,
       "promo": false
     },
@@ -40,20 +54,6 @@
       "ts": 1798570920000,
       "topic": "business",
       "topicLabel": "Business of legal tech",
-      "when": "Today",
-      "strong": true,
-      "promo": false
-    },
-    {
-      "title": "Give Associates A Place In The AI Development Budget",
-      "link": "https://abovethelaw.com/2026/12/give-associates-a-place-in-the-ai-development-budget/",
-      "desc": "Agreeing with a confident system provides weak evidence of independent competence. The post Give Associates A Place In The AI Development Budget appeared first on Above the Law .",
-      "date": "Mon, 28 Dec 2026 20:01:00 +0000",
-      "img": "https://abovethelaw.com/wp-content/uploads/sites/4/2025/08/GettyImages-1475813704-scaled.jpg",
-      "source": "Above the Law",
-      "ts": 1798488060000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
       "when": "Yesterday",
       "strong": true,
       "promo": false
