@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T00:38:34.352Z",
+  "builtAt": "2027-01-02T06:29:20.959Z",
   "count": 10,
   "items": [
     {
@@ -129,16 +129,16 @@
       "promo": false
     },
     {
-      "title": "Legal Researchers Using Claude Can Now Access The Library at LexBlog for Legal Commentary and Analysis",
-      "link": "https://www.lawnext.com/2026/12/legal-researchers-using-claude-can-now-access-the-library-at-lexblog-for-legal-commentary-and-analysis.html",
-      "desc": "You may know LexBlog as a longstanding publishing platform for legal blogs. But what you may not know is that it has also launched an ambitious project to preserve legal commentary, client alerts…",
-      "date": "Wed, 16 Dec 2026 14:25:24 +0000",
-      "img": "https://www.lawnext.com/wp-content/uploads/2026/12/LibraryAtLexBlog-Featured.jpg",
-      "source": "LawNext",
-      "ts": 1797431124000,
-      "topic": "firms",
-      "topicLabel": "Firms & practice",
-      "when": "Dec 16, 2026",
+      "title": "AL Interview: Robert Mahari, Head of Claude for Legal",
+      "link": "https://www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal/",
+      "desc": "Anthropic made a major splash when it launched into the legal vertical. In this AL Interview, Robert Mahari, Head of Claude for Legal, and who",
+      "date": "Thu, 17 Dec 2026 08:01:35 +0000",
+      "img": "https://www.artificiallawyer.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-07.41.08.png",
+      "source": "Artificial Lawyer",
+      "ts": 1797494495000,
+      "topic": "business",
+      "topicLabel": "Business of legal tech",
+      "when": "Dec 17, 2026",
       "strong": true,
       "promo": false
     }
